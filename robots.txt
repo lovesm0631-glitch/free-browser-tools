@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lovesm0631-glitch.github.io/free-browser-tools/sitemap.xml

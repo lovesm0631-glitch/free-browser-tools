@@ -1,0 +1,169 @@
+# Free Browser Tools
+
+**Small web tools that run entirely in your browser — no sign-up, no upload, no install.**
+
+Every tool here is a static page. The file you drop in is read and processed on your own device with JavaScript, and there is no server that receives it. Nothing to install, no account to create, no trial that runs out before you finish the job. Most of them take one input, give one clean output, and get out of the way.
+
+A few have a one-time Pro upgrade that removes a limit (a watermark, a page cap, an export size). There is no subscription on any of them.
+
+```
+100% client-side  ·  no account  ·  no upload  ·  no subscription
+```
+
+- [Design & creators](#design--creators)
+- [Productivity & writing](#productivity--writing)
+- [Business & data](#business--data)
+- [Also in Korean](#also-in-korean)
+- [Why these are built this way](#why-these-are-built-this-way)
+- [Privacy](#privacy)
+- [Machine-readable index](#machine-readable-index)
+
+---
+
+## Design & creators
+
+### [QuickMock](https://quickmock-app.vercel.app) — screenshot → promo mockup
+
+Drop a screenshot, pick a gradient and a browser, MacBook or iPhone frame, and download a PNG that looks like a launch asset instead of a screen grab. Exact export sizes for link previews, X/16:9, square, 4:5 and 9:16.
+
+`Free:` browser frame, six gradients, standard PNG with a small badge · `Pro $9 once:` no badge, 4K export, MacBook and iPhone frames
+
+### [YearPixel](https://yearpixel.vercel.app) — your year as pixels
+
+One square a day for a mood or a habit. In December the same squares become a poster, a 4K phone wallpaper and a share card, drawn in the browser.
+
+`Free:` one board, two palettes, share cards with a small mark · `Pro $9 once:` more palettes, full year report, wallpaper styles
+
+### [BlurShot](https://blurshot.vercel.app) — blur personal info in a screenshot
+
+Drag a box over a phone number, card number or licence plate and BlurShot covers it before you post. The image never leaves the tab.
+
+`Free:` one image at a time, up to 1280 px · `Pro $7 once:` larger images and batch work
+
+### [StageCue](https://stagecue-app.vercel.app) — event timer with phone cues
+
+Turns any screen into a huge countdown for a stage, projector or livestream, and lets the person running the show send cues like “2 min left” from their phone. Pair by room code — no account, no app.
+
+`Free:` a room and the full timer, free plan forever · `Pro $12 once:` no subscription at any point
+
+---
+
+## Productivity & writing
+
+### [CleanText](https://cleantext-app.vercel.app) — paste once, get clean plain text
+
+Strips Markdown marks, hard line breaks, double spaces and curly quotes from a ChatGPT answer, a PDF copy or a web page. One click, no settings.
+
+`Free:` 3,000 characters a run · `Pro $7 once:` longer documents and extra cleanup rules
+
+### [CleanFeed](https://cleanfeed-app.vercel.app) — clear old likes, reposts and subscriptions
+
+TikTok, X, YouTube and Instagram have no “delete all” button. CleanFeed reads the data export they already give you, filters what should go, and produces a cleanup script or a Chrome extension that works at human pace. It never asks for your password.
+
+`Free:` preview any export and clear 25 items · `Pro $9 once:` unlimited lists and the extension
+
+### [FocusCafe](https://focuscafe-app.vercel.app) — focus sounds and a 25-minute timer
+
+Mix rain, cafe murmur and brown noise under a pomodoro timer. Every sound is synthesised in the browser — no audio files, no video feed to wander into, no ads.
+
+`Free:` three sounds and the 25-minute timer, one saved mix · `Pro $7 once:` the full sound set and more saved mixes
+
+### [BioCard](https://biocard-app.vercel.app) — a link-in-bio page as one HTML file
+
+Build a link page and download a single HTML file with a QR business card and a share image. Host it anywhere, or keep it local.
+
+`Free:` up to four links, with a small line at the bottom · `Pro $7 once:` more links, no line, export extras
+
+---
+
+## Business & data
+
+### [BucketBudget](https://bucketbudget-app.vercel.app) — know what you can safely spend
+
+Type your checking balance once. BucketBudget fills rent, taxes, emergency fund and fixed bills in priority order and shows the money that is actually spendable. No bank login.
+
+`Free:` five envelopes and a summary card · `Pro $7 once:` more envelopes and a printable summary
+
+### [SignKit](https://signkit-app.vercel.app) — printable QR signs for Wi-Fi, reviews and menus
+
+Type a Wi-Fi password, a Google review link or a menu URL and print a sign in a few seconds. US Letter, A4, postcard and 5 × 7 in layouts, rendered in the browser.
+
+`Free:` 150 dpi PNG export · `Pro $7 once:` higher-resolution print exports
+
+### [SafeRedact](https://saferedact-kr.vercel.app/en) — redact a PDF so the text is really gone
+
+Finds ID numbers, phone numbers, emails, card and account numbers in a contract or statement, covers them with black boxes, and saves a new PDF with the text stream and metadata destroyed — so copy, search and select find nothing.
+
+`Free:` first 2 pages · `Pro $9 once:` unlimited pages
+
+### [SubFix](https://subfix-kr.vercel.app/en) — fix SRT and VTT subtitles
+
+Drag in a subtitle file and it repairs overlapping timecodes, reversed times and awkward line breaks, then shifts sync and converts between SRT, VTT and TXT.
+
+`Free:` first 30 cues · `Pro $9 once:` whole files
+
+### [CleanCSV](https://cleancsv-kr.vercel.app/en) — clean a messy CSV in 30 seconds
+
+Repairs broken Korean encoding (EUC-KR/CP949), unifies dates and phone numbers, drops duplicate and empty rows, and exports a clean CSV. Built for exports from shopping malls and CRMs.
+
+`Free:` up to 50 rows · `Pro $9 once:` whole files
+
+### [SheetMerge](https://sheetmerge-ten.vercel.app/en) — merge many Excel and CSV files
+
+Upload dozens of `.xlsx` and `.csv` files from different sources, match columns automatically (`주문일` / `결제일` / `거래일`), drop duplicates and empty rows, and get one table.
+
+`Free:` 2 files, 500 rows in total · `Pro $9 once:` more files and rows
+
+---
+
+## Also in Korean
+
+The same studio builds Korean-first tools. Each one runs the same way — in the browser, with no account and no upload. Many have an English UI at `/en`.
+
+| Tool | What it does | Free | Pro |
+| --- | --- | --- | --- |
+| [TaxSheet](https://taxsheet-kr.vercel.app/en) | Tax-invoice and receipt PDFs → one Excel table with VAT totals | 3 documents at a time | 17,000원 once |
+| [QuickQuote KR](https://quickquote-kr.vercel.app) | Quotes and transaction statements as PDF, with 10% VAT and 3.3% withholding | 3 PDFs a month | $9 once |
+| [LocalFileTools](https://localfile-tools.vercel.app/en) | Eight PDF and image tools: merge, split, PDF→image, image→PDF | 10 files at a time | $9 once |
+| [BizReply](https://bizreply-kr.vercel.app) | Customer-reply wording for 31 situations in three tones | 8 scenarios, polite tone | $9 once |
+| [DeunggiCheck](https://deunggi-check.vercel.app/en) | Reads a Korean property register PDF and flags seizure, auction, trust and mortgage | readings, summary, checklist | $9 once for print and report extras |
+| [ReviewRadar](https://review-radar-kr.vercel.app) | Sorts 1–2 star reviews into causes and a fix order | 30 reviews | $12 once |
+| [ResumeMatrix](https://resume-matrix.vercel.app/en) | Turns a stack of résumé PDFs into one comparison table | 3 applicants | 17,000원 once |
+| [ClipToPost](https://clip-to-post.vercel.app) | Video subtitles → blog, Instagram and Threads posts | 1,500 characters | $9 once |
+| [HookExtract](https://hookextract.vercel.app) | Scores the first three seconds of a YouTube or Shorts script | 3 analyses a day | $9 a month |
+| [CardLeak](https://cardleak.vercel.app) | Finds subscriptions, duplicate charges and price rises in a card statement | 1 file, top 3 | $9 once |
+| [ClauseShield](https://clauseshield.vercel.app) | Flags risky clauses in contracts and drafts the change request | 1 contract, 2 clauses | $12 once |
+| [AdWatch](https://adwatch-kr.vercel.app) | Checks ad and product copy for banned claims | 1,000 characters | $12 once |
+| [LegalKit](https://legal-devtools-kr.vercel.app/en) | Privacy policy, terms and cookie policy generators plus developer utilities | all six generators | $9 once |
+| [Seller Margin](https://seller-margin-calc-cyan.vercel.app) | Margin calculator for Korean marketplaces and delivery apps | all features | free |
+
+---
+
+## Why these are built this way
+
+- **No server in the middle.** Files are opened with the browser's File API and processed in memory. There is no upload endpoint to send them to, so a contract, a card statement or a photo of your ID stays where it is.
+- **No account.** There is no login screen, no email capture and no “verify to continue”. What you get on the first screen is the whole tool.
+- **Static and small.** Each tool is a static build served from a CDN. After the first load most of them keep working offline.
+- **One-time Pro, not a subscription.** A Pro licence is a key you paste once; the tool checks the key and nothing else. No card on file, no renewal.
+
+## Privacy
+
+- No analytics scripts, ad networks, session recorders or third-party trackers are loaded on the tool pages.
+- The only network request a tool makes for licensing is a key check, and only when you enter a key.
+- Local state (a saved board, a saved mix) lives in your browser's own storage, and clearing site data removes it.
+
+## Machine-readable index
+
+[`tools.json`](tools.json) lists every tool with its URL, category, what it does, and what the free tier includes — handy if you want to build your own directory, a link page, or a status check.
+
+## Suggest a tool or report a broken link
+
+Open an issue with the URL and what happened. Tools that need a server, an account, or a paid plan just to try are out of scope for this list.
+
+## License
+
+The list itself is [MIT](LICENSE). Each tool is a separate product; its own terms apply to its Pro tier.
+
+---
+
+<sub>Built and maintained by [kneb](https://hongsam0.gumroad.com) — small browser tools, made one at a time.</sub>

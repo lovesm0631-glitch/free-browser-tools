@@ -1,0 +1,288 @@
+{
+  "name": "Free Browser Tools",
+  "description": "Small web tools that run entirely in your browser — no sign-up, no upload, no install.",
+  "homepage": "https://lovesm0631-glitch.github.io/free-browser-tools/",
+  "updated": "2026-12-13",
+  "tools": [
+    {
+      "slug": "quickmock",
+      "name": "QuickMock",
+      "url": "https://quickmock-app.vercel.app",
+      "category": "Design & creators",
+      "summary": "Turn a screenshot into a promo mockup with a gradient background and a browser, MacBook or iPhone frame; export exact feed sizes as PNG.",
+      "free": "Browser frame, six gradients, standard PNG with a small badge",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/quickmock-pro" },
+      "tags": ["screenshot", "mockup", "png", "social media"]
+    },
+    {
+      "slug": "yearpixel",
+      "name": "YearPixel",
+      "url": "https://yearpixel.vercel.app",
+      "category": "Design & creators",
+      "summary": "Tap one square a day for a mood or habit; the year turns into a pixel poster, a 4K phone wallpaper and a share card.",
+      "free": "One board, two palettes, share cards with a small mark",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/yearpixel-pro" },
+      "tags": ["habit tracker", "poster", "wallpaper", "year in pixels"]
+    },
+    {
+      "slug": "blurshot",
+      "name": "BlurShot",
+      "url": "https://blurshot.vercel.app",
+      "category": "Design & creators",
+      "summary": "Drag a box over a phone number, card number or licence plate and blur it before posting the screenshot; images stay in the tab.",
+      "free": "One image at a time, up to 1280 px",
+      "pro": { "price": "$7 once", "url": "https://hongsam0.gumroad.com/l/blurshot-pro" },
+      "tags": ["privacy", "screenshot", "blur", "redact"]
+    },
+    {
+      "slug": "stagecue",
+      "name": "StageCue",
+      "url": "https://stagecue-app.vercel.app",
+      "category": "Design & creators",
+      "summary": "Full-screen countdown for a stage, projector or livestream, with cue messages like “2 min left” sent from a phone by room code.",
+      "free": "A room and the full timer, free plan forever",
+      "pro": { "price": "$12 once", "url": "https://hongsam0.gumroad.com/l/stagecue-pro" },
+      "tags": ["timer", "presentation", "events", "livestream"]
+    },
+    {
+      "slug": "cleantext",
+      "name": "CleanText",
+      "url": "https://cleantext-app.vercel.app",
+      "category": "Productivity & writing",
+      "summary": "Strip Markdown marks, hard line breaks, double spaces and curly quotes from pasted text in one click.",
+      "free": "3,000 characters a run",
+      "pro": { "price": "$7 once", "url": "https://hongsam0.gumroad.com/l/cleantext-pro" },
+      "tags": ["text", "markdown", "cleanup", "formatting"]
+    },
+    {
+      "slug": "cleanfeed",
+      "name": "CleanFeed",
+      "url": "https://cleanfeed-app.vercel.app",
+      "category": "Productivity & writing",
+      "summary": "Reads your TikTok, X, YouTube or Instagram data export and produces a cleanup script or Chrome extension to clear old likes, reposts and subscriptions.",
+      "free": "Preview any export and clear 25 items",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/cleanfeed-pro" },
+      "tags": ["social media", "cleanup", "data export", "chrome extension"]
+    },
+    {
+      "slug": "focuscafe",
+      "name": "FocusCafe",
+      "url": "https://focuscafe-app.vercel.app",
+      "category": "Productivity & writing",
+      "summary": "Mix rain, cafe murmur and brown noise under a pomodoro timer; every sound is synthesised in the browser with no ads and no audio files.",
+      "free": "Three sounds and the 25-minute timer, one saved mix",
+      "pro": { "price": "$7 once", "url": "https://hongsam0.gumroad.com/l/focuscafe-pro" },
+      "tags": ["focus", "white noise", "pomodoro", "timer"]
+    },
+    {
+      "slug": "biocard",
+      "name": "BioCard",
+      "url": "https://biocard-app.vercel.app",
+      "category": "Productivity & writing",
+      "summary": "Build a link-in-bio page and download one HTML file with a QR business card and a share image.",
+      "free": "Up to four links, with a small line at the bottom",
+      "pro": { "price": "$7 once", "url": "https://hongsam0.gumroad.com/l/biocard-pro" },
+      "tags": ["link in bio", "qr code", "html", "business card"]
+    },
+    {
+      "slug": "bucketbudget",
+      "name": "BucketBudget",
+      "url": "https://bucketbudget-app.vercel.app",
+      "category": "Business & data",
+      "summary": "Type your checking balance once; rent, taxes, emergency fund and fixed bills fill in priority order and the screen shows what you can safely spend.",
+      "free": "Five envelopes and a summary card",
+      "pro": { "price": "$7 once", "url": "https://hongsam0.gumroad.com/l/bucketbudget-pro" },
+      "tags": ["budget", "envelope budgeting", "personal finance"]
+    },
+    {
+      "slug": "signkit",
+      "name": "SignKit",
+      "url": "https://signkit-app.vercel.app",
+      "category": "Business & data",
+      "summary": "Type a Wi-Fi password, review link or menu URL and print a QR sign in US Letter, A4, postcard or 5 × 7 in.",
+      "free": "150 dpi PNG export",
+      "pro": { "price": "$7 once", "url": "https://hongsam0.gumroad.com/l/signkit-pro" },
+      "tags": ["qr code", "print", "wifi", "small business"]
+    },
+    {
+      "slug": "saferedact",
+      "name": "SafeRedact",
+      "url": "https://saferedact-kr.vercel.app/en",
+      "category": "Business & data",
+      "summary": "Finds ID, phone, email, card and account numbers in a PDF, covers them with black boxes, and saves a new PDF with the text layer and metadata destroyed.",
+      "free": "First 2 pages",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/saferedact-pro" },
+      "tags": ["pdf", "redaction", "privacy", "personal data"]
+    },
+    {
+      "slug": "subfix",
+      "name": "SubFix",
+      "url": "https://subfix-kr.vercel.app/en",
+      "category": "Business & data",
+      "summary": "Repairs overlapping timecodes, reversed times and awkward line breaks in SRT and VTT subtitles, shifts sync and converts formats.",
+      "free": "First 30 cues",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/subfix-pro" },
+      "tags": ["subtitles", "srt", "vtt", "video"]
+    },
+    {
+      "slug": "cleancsv",
+      "name": "CleanCSV",
+      "url": "https://cleancsv-kr.vercel.app/en",
+      "category": "Business & data",
+      "summary": "Repairs broken Korean encoding, unifies dates and phone numbers, drops duplicate and empty rows, and exports a clean CSV.",
+      "free": "Up to 50 rows",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/cleancsv-pro" },
+      "tags": ["csv", "euc-kr", "data cleaning", "spreadsheet"]
+    },
+    {
+      "slug": "sheetmerge",
+      "name": "SheetMerge",
+      "url": "https://sheetmerge-ten.vercel.app/en",
+      "category": "Business & data",
+      "summary": "Merge dozens of .xlsx and .csv files from different sources with automatic column matching, duplicate and empty-row removal.",
+      "free": "2 files, 500 rows in total",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/sheetmerge-pro" },
+      "tags": ["excel", "csv", "merge", "spreadsheet"]
+    },
+    {
+      "slug": "taxsheet",
+      "name": "TaxSheet",
+      "url": "https://taxsheet-kr.vercel.app/en",
+      "category": "Also in Korean",
+      "summary": "Extracts dates, business numbers, supply amounts and VAT from tax-invoice and receipt PDFs into one Excel table, with monthly VAT totals.",
+      "free": "3 documents at a time",
+      "pro": { "price": "17,000 KRW once", "url": "https://hongsam0.gumroad.com/l/taxsheet-pro" },
+      "tags": ["tax invoice", "vat", "excel", "korea"]
+    },
+    {
+      "slug": "quickquote-kr",
+      "name": "QuickQuote KR",
+      "url": "https://quickquote-kr.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Quotes and transaction statements as PDF with 10% VAT and 3.3% withholding calculated, in about a minute.",
+      "free": "3 PDFs a month",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/quickquote-kr-pro" },
+      "tags": ["invoice", "quote", "pdf", "korea"]
+    },
+    {
+      "slug": "localfiletools",
+      "name": "LocalFileTools",
+      "url": "https://localfile-tools.vercel.app/en",
+      "category": "Also in Korean",
+      "summary": "Eight PDF and image tools in one page: merge, split, PDF to image, image to PDF and more, all locally.",
+      "free": "10 files at a time",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/localfiletools-pro" },
+      "tags": ["pdf", "image", "merge", "convert"]
+    },
+    {
+      "slug": "bizreply",
+      "name": "BizReply",
+      "url": "https://bizreply-kr.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Customer-reply wording for 31 situations in three tones, ready to copy in about ten seconds.",
+      "free": "8 scenarios in the polite tone",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/bizreply-pro" },
+      "tags": ["customer service", "templates", "writing", "korea"]
+    },
+    {
+      "slug": "deunggi-check",
+      "name": "DeunggiCheck",
+      "url": "https://deunggi-check.vercel.app/en",
+      "category": "Also in Korean",
+      "summary": "Reads a Korean property register PDF and flags seizure, auction, trust and mortgage entries with a risk summary and checklist.",
+      "free": "Readings, summary and checklist",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/deunggi-check-pro" },
+      "tags": ["real estate", "pdf", "contract", "korea"]
+    },
+    {
+      "slug": "review-radar",
+      "name": "ReviewRadar",
+      "url": "https://review-radar-kr.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Sorts 1–2 star reviews into causes, ranks what to fix first and drafts response wording.",
+      "free": "30 reviews",
+      "pro": { "price": "$12 once", "url": "https://hongsam0.gumroad.com/l/review-radar-pro" },
+      "tags": ["reviews", "ecommerce", "customer feedback", "korea"]
+    },
+    {
+      "slug": "resume-matrix",
+      "name": "ResumeMatrix",
+      "url": "https://resume-matrix.vercel.app/en",
+      "category": "Also in Korean",
+      "summary": "Turns a stack of résumé PDFs into one comparison table against your own criteria, so ten applicants can be read side by side.",
+      "free": "3 applicants",
+      "pro": { "price": "17,000 KRW once", "url": "https://hongsam0.gumroad.com/l/resume-matrix-pro" },
+      "tags": ["hiring", "resume", "pdf", "comparison"]
+    },
+    {
+      "slug": "clip-to-post",
+      "name": "ClipToPost",
+      "url": "https://clip-to-post.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Converts video subtitles into a blog post, an Instagram caption and a Threads post, cleaning repeated lines and timecodes first.",
+      "free": "1,500 characters of script",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/clip-to-post-pro" },
+      "tags": ["subtitles", "blog", "instagram", "content repurposing"]
+    },
+    {
+      "slug": "hookextract",
+      "name": "HookExtract",
+      "url": "https://hookextract.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Scores the first three seconds of a YouTube or Shorts script and shows which hook devices are in play and how the script is structured.",
+      "free": "3 analyses a day",
+      "pro": { "price": "$9 a month", "url": "https://hongsam0.gumroad.com/l/hookextract-pro" },
+      "tags": ["youtube", "shorts", "script", "content"]
+    },
+    {
+      "slug": "cardleak",
+      "name": "CardLeak",
+      "url": "https://cardleak.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Reads a card statement and finds recurring subscriptions, duplicate charges and price increases, with a cancellation request draft.",
+      "free": "1 file, top 3 results",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/cardleak-pro" },
+      "tags": ["subscriptions", "card statement", "personal finance", "csv"]
+    },
+    {
+      "slug": "clauseshield",
+      "name": "ClauseShield",
+      "url": "https://clauseshield.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Flags risky clauses in a contract against 21 rules and drafts the wording to ask for instead.",
+      "free": "1 contract, 2 clauses",
+      "pro": { "price": "$12 once", "url": "https://hongsam0.gumroad.com/l/clause-shield-pro" },
+      "tags": ["contract", "freelance", "pdf", "legal"]
+    },
+    {
+      "slug": "adwatch",
+      "name": "AdWatch",
+      "url": "https://adwatch-kr.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Checks product pages and ad copy for prohibited claims and suggests wording that passes review.",
+      "free": "1,000 characters",
+      "pro": { "price": "$12 once", "url": "https://hongsam0.gumroad.com/l/adwatch-pro" },
+      "tags": ["advertising", "compliance", "copywriting", "korea"]
+    },
+    {
+      "slug": "legalkit",
+      "name": "LegalKit",
+      "url": "https://legal-devtools-kr.vercel.app/en",
+      "category": "Also in Korean",
+      "summary": "Generates a privacy policy, terms of service and cookie policy, plus small developer checks.",
+      "free": "All six generators",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/legalkit-pro" },
+      "tags": ["privacy policy", "terms", "legal", "generator"]
+    },
+    {
+      "slug": "seller-margin",
+      "name": "Seller Margin",
+      "url": "https://seller-margin-calc-cyan.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Margin calculator for Korean marketplaces and delivery apps: fees, shipping, VAT and break-even ROAS in one screen.",
+      "free": "All features",
+      "pro": null,
+      "tags": ["margin", "ecommerce", "calculator", "korea"]
+    }
+  ]
+}
