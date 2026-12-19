@@ -1,5 +1,7 @@
 # Free Browser Tools
 
+[![Featured on LaunchDB](https://bigideasdb.com/assets/launchdb/launchdb-badge.png)](https://bigideasdb.com/launchdb/launches/free-browser-tools?ref=badge)
+
 **Small web tools that run entirely in your browser — no sign-up, no upload, no install.**
 
 Every tool here is a static page. The file you drop in is read and processed on your own device with JavaScript, and there is no server that receives it. Nothing to install, no account to create, no trial that runs out before you finish the job. Most of them take one input, give one clean output, and get out of the way.
