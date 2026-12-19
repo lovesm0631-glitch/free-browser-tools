@@ -2,7 +2,7 @@
   "name": "Free Browser Tools",
   "description": "Small web tools that run entirely in your browser — no sign-up, no upload, no install.",
   "homepage": "https://lovesm0631-glitch.github.io/free-browser-tools/",
-  "updated": "2026-12-13",
+  "updated": "2026-12-19",
   "tools": [
     {
       "slug": "quickmock",
@@ -43,6 +43,26 @@
       "free": "A room and the full timer, free plan forever",
       "pro": { "price": "$12 once", "url": "https://hongsam0.gumroad.com/l/stagecue-pro" },
       "tags": ["timer", "presentation", "events", "livestream"]
+    },
+    {
+      "slug": "appiconkit",
+      "name": "AppIconKit",
+      "url": "https://appiconkit.vercel.app",
+      "category": "Design & creators",
+      "summary": "Drop one logo and get the full app icon set: favicon.ico, PNG sizes, apple-touch icon, an iOS AppIcon.appiconset, Android adaptive icons, a PWA manifest, a 1200x630 social card and a head snippet as one ZIP.",
+      "free": "One logo, favicon preview, favicon.ico and favicon-32x32.png",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/appiconkit-pro" },
+      "tags": ["app icon", "favicon", "ios", "android", "pwa", "design"]
+    },
+    {
+      "slug": "motionsvg",
+      "name": "MotionSVG",
+      "url": "https://motionsvg-app.vercel.app",
+      "category": "Design & creators",
+      "summary": "Paste an SVG and give its elements an entrance or loop animation — 22 presets with per-element duration, delay and easing — then copy the scoped CSS or download a self-animating SVG.",
+      "free": "Live preview, CSS copy with a credit comment, one SVG",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/motionsvg-pro" },
+      "tags": ["svg", "animation", "css", "design", "motion"]
     },
     {
       "slug": "cleantext",

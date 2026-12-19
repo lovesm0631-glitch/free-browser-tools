@@ -46,6 +46,18 @@ Turns any screen into a huge countdown for a stage, projector or livestream, and
 
 `Free:` a room and the full timer, free plan forever · `Pro $12 once:` no subscription at any point
 
+### [AppIconKit](https://appiconkit.vercel.app) — one logo → the whole app icon set
+
+Drop a PNG, JPG, WebP or SVG logo and get everything an app project expects: `favicon.ico`, PNG sizes, an apple-touch icon, an iOS `AppIcon.appiconset` with `Contents.json`, Android adaptive icons at five densities, a PWA manifest, a 1200×630 social card and a `<head>` snippet — as one folder-shaped ZIP. Everything is drawn in the browser.
+
+`Free:` one logo, favicon preview, `favicon.ico` and `favicon-32x32.png` · `Pro $9 once:` every platform, the `<head>` snippet, ten logos per run
+
+### [MotionSVG](https://motionsvg-app.vercel.app) — animate an SVG with CSS in a click
+
+Paste an SVG and give every animatable element an entrance or loop animation — 22 presets with per-element duration, delay and easing — then copy the scoped CSS or, on Pro, download the SVG with the animation embedded so it moves on its own. Every rule respects `prefers-reduced-motion`.
+
+`Free:` live preview, CSS copy with a credit comment, one SVG · `Pro $9 once:` clean CSS, animated `.svg` download, five SVGs
+
 ---
 
 ## Productivity & writing
