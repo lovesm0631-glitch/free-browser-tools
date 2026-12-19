@@ -12,7 +12,7 @@ A few have a one-time Pro upgrade that removes a limit (a watermark, a page cap,
 100% client-side  ·  no account  ·  no upload  ·  no subscription
 ```
 
-**Find it by task:** trim or fade audio without uploading · screen recording to GIF under 8 MB · passport photo 4×6 print sheet · watermark Etsy listing photos · `.cube` LUT from a reference photo · time zone meeting planner · bank statement PDF to Excel · redact a PDF so the text is gone · fix broken Korean CSV encoding · SRT subtitle repair · app icon and favicon set · SVG CSS animation · invoice and quote PDF · event countdown timer · Airbnb Wi-Fi QR sign
+**Find it by task:** trim or fade audio without uploading · screen recording to GIF under 8 MB · passport photo 4×6 print sheet · watermark Etsy listing photos · `.cube` LUT from a reference photo · time zone meeting planner · bank statement PDF to Excel · redact a PDF so the text is gone · fix broken Korean CSV encoding · SRT subtitle repair · app icon and favicon set · SVG CSS animation · invoice and quote PDF · event countdown timer · Airbnb Wi-Fi QR sign · i18n JSON validator without upload · CSV translation QA · translation placeholder checker
 
 - [Design & creators](#design--creators)
 - [Productivity & writing](#productivity--writing)
@@ -177,6 +177,12 @@ Reads a bank or card statement PDF with pdf.js in the tab and groups the text it
 Guest posters for Airbnb hosts, guesthouses, cafés and shared offices: Wi-Fi, check-in / check-out, parking, bins, house rules and a contact number on one print-ready sheet, with a Wi-Fi QR guests scan instead of typing a password.
 
 `Free:` Classic theme, English labels, 150 dpi PNG, small badge · `Pro $9 once:` 6 themes, 2–3 languages, no badge, logo, 300 dpi PNG, print-ready PDF, one page per room
+
+### [LocaleGuard](https://localeguard-app.vercel.app) — find broken i18n strings before launch
+
+Drop `en.json`, `ko.json`, `ja.json` — or one CSV with `key,en,ko,ja` columns — and LocaleGuard flags missing keys, extra keys, empty strings, broken placeholders (`{name}`, `{{count}}`, `%s`, `%d`, `${var}`), broken HTML tags and values left identical to the source, per language, in the browser. Fix a value inline and that key is re-checked at once.
+
+`Free:` 1 base + 2 translated languages, up to 100 keys, all checks and inline fixes · `Pro $9 once:` unlimited languages and keys, fixed-files ZIP, HTML + JSON QA report
 
 ---
 
