@@ -1,6 +1,6 @@
 # Free Browser Tools
 
-[![Featured on LaunchDB](https://bigideasdb.com/assets/launchdb/launchdb-badge.png)](https://bigideasdb.com/launchdb/launches/free-browser-tools?ref=badge)
+[![Featured on LaunchDB](https://bigideasdb.com/assets/launchdb/launchdb-badge.png)](https://bigideasdb.com/launchdb/launches/free-browser-tools?ref=badge) [![Free Browser Tools on LetsLaunch](https://letslaunch.today/badge/free-browser-tools.svg)](https://letslaunch.today/product/free-browser-tools)
 
 **Small web tools that run entirely in your browser — no sign-up, no upload, no install.**
 

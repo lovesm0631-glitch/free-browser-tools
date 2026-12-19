@@ -145,7 +145,8 @@ page = f"""<!doctype html>
   <footer>
     <p>Every tool is a static page. Nothing is sent to a server; the only request a tool makes is an optional licence check when you paste a Pro key.</p>
     <p><a href="https://github.com/lovesm0631-glitch/free-browser-tools">Source and the full list on GitHub</a> · <a href="tools.json">tools.json</a> · <a href="https://hongsam0.gumroad.com">Store</a></p>
-    <p><a href="https://bigideasdb.com/launchdb/launches/free-browser-tools?ref=badge" target="_blank" rel="noopener"><img src="https://bigideasdb.com/assets/launchdb/launchdb-badge.png" alt="Featured on LaunchDB" width="250" height="75"></a></p>
+    <p><a href="https://bigideasdb.com/launchdb/launches/free-browser-tools?ref=badge" target="_blank" rel="noopener"><img src="https://bigideasdb.com/assets/launchdb/launchdb-badge.png" alt="Featured on LaunchDB" width="250" height="75"></a>
+    <a href="https://letslaunch.today/product/free-browser-tools" target="_blank" rel="noopener"><img src="https://letslaunch.today/badge/free-browser-tools.svg" alt="Free Browser Tools on LetsLaunch" width="250" height="54"></a></p>
   </footer>
 </div>
 <script>
