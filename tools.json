@@ -65,6 +65,56 @@
       "tags": ["svg", "animation", "css", "design", "motion"]
     },
     {
+      "slug": "audiotrim",
+      "name": "AudioTrim",
+      "url": "https://audiotrim-app.vercel.app",
+      "category": "Design & creators",
+      "summary": "Cut, fade and level an audio clip in the browser: drag the waveform ends, add a fade, fix the volume and export a clean WAV or MP3 — the audio is decoded and encoded in the tab with no upload.",
+      "free": "Clips up to 3:00, 5 s fades, 16-bit WAV",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/audiotrim-pro" },
+      "tags": ["audio", "mp3", "wav", "trim", "fade", "podcast"]
+    },
+    {
+      "slug": "cinelut",
+      "name": "CineLUT",
+      "url": "https://cinelut-app.vercel.app",
+      "category": "Design & creators",
+      "summary": "Drop a reference frame and get a 33³ .cube LUT that matches its colour: luminance histogram, black and white points, exposure and colour cast become a look you can apply in any editor.",
+      "free": "Full analysis and before/after preview",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/cinelut-pro" },
+      "tags": ["lut", "color grading", "video", "cube", "film", "color"]
+    },
+    {
+      "slug": "idphotogrid",
+      "name": "IDPhotoGrid",
+      "url": "https://idphotogrid-app.vercel.app",
+      "category": "Design & creators",
+      "summary": "Passport, visa and ID photos at the exact millimetre size each country asks for, laid out on a 4×6 inch 300 dpi print sheet with cut guides, ready for a pharmacy kiosk or a home printer.",
+      "free": "Two sizes, 900×600 preview sheet with a watermark",
+      "pro": { "price": "$7 once", "url": "https://hongsam0.gumroad.com/l/idphotogrid-pro" },
+      "tags": ["passport photo", "id photo", "visa", "photo print", "4x6"]
+    },
+    {
+      "slug": "loopsnap",
+      "name": "LoopSnap",
+      "url": "https://loopsnap-app.vercel.app",
+      "category": "Design & creators",
+      "summary": "Turn a screen recording into a GIF that fits where you are posting it: trim the clip, pick Discord 8 MB, Notion 5 MB or X 15 MB, and re-encode down a quality ladder until the file fits. Encoded in the tab.",
+      "free": "5 s, 480 px, 10 fps, 128 colours, watermark",
+      "pro": { "price": "$7 once", "url": "https://hongsam0.gumroad.com/l/loopsnap-pro" },
+      "tags": ["gif", "screen recording", "video", "convert", "compress"]
+    },
+    {
+      "slug": "sellermark",
+      "name": "SellerMark",
+      "url": "https://sellermark-app.vercel.app",
+      "category": "Design & creators",
+      "summary": "Watermark product photos and page screenshots for digital-product sellers (Etsy, Gumroad, SmartStore) with a diagonal tiled mark and shop logo, then export 300 dpi PNG, JPG, PDF or ZIP.",
+      "free": "3 files, 2000 px, PNG with a small credit",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/sellermark-pro" },
+      "tags": ["watermark", "etsy", "product photo", "pdf", "seller"]
+    },
+    {
       "slug": "cleantext",
       "name": "CleanText",
       "url": "https://cleantext-app.vercel.app",
@@ -103,6 +153,16 @@
       "free": "Up to four links, with a small line at the bottom",
       "pro": { "price": "$7 once", "url": "https://hongsam0.gumroad.com/l/biocard-pro" },
       "tags": ["link in bio", "qr code", "html", "business card"]
+    },
+    {
+      "slug": "zonesync",
+      "name": "ZoneSync",
+      "url": "https://zonesync-app.vercel.app",
+      "category": "Productivity & writing",
+      "summary": "Line up your clients' and teammates' clocks side by side, see the hours that overlap 09:00–18:00 for every city, and copy a meeting proposal with each local time, day and an .ics invite.",
+      "free": "3 cities, overlap highlight, proposal copy",
+      "pro": { "price": "$7 once", "url": "https://hongsam0.gumroad.com/l/zonesync-pro" },
+      "tags": ["time zone", "meeting planner", "remote work", "calendar", "ics"]
     },
     {
       "slug": "bucketbudget",
@@ -163,6 +223,26 @@
       "free": "2 files, 500 rows in total",
       "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/sheetmerge-pro" },
       "tags": ["excel", "csv", "merge", "spreadsheet"]
+    },
+    {
+      "slug": "localstatement",
+      "name": "LocalStatement",
+      "url": "https://localstatement-app.vercel.app",
+      "category": "Business & data",
+      "summary": "Turn a bank or card statement PDF into a clean table and export CSV or Excel — the PDF is parsed in the browser and never uploaded.",
+      "free": "Page 1 table and CSV",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/localstatement-pro" },
+      "tags": ["pdf", "bank statement", "csv", "excel", "finance"]
+    },
+    {
+      "slug": "hostsign",
+      "name": "HostSign",
+      "url": "https://hostsign-app.vercel.app",
+      "category": "Business & data",
+      "summary": "Guest posters for Airbnb hosts, guesthouses and cafés: Wi-Fi QR, check-in and check-out times, parking, bins and house rules on one print-ready sheet in six themes and several languages.",
+      "free": "Classic theme, English labels, 150 dpi PNG, small badge",
+      "pro": { "price": "$9 once", "url": "https://hongsam0.gumroad.com/l/hostsign-pro" },
+      "tags": ["airbnb", "wifi qr", "sign", "print", "host", "guesthouse"]
     },
     {
       "slug": "taxsheet",

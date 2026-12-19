@@ -73,7 +73,7 @@ page = f"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Free Browser Tools — no sign-up, no upload, 100% in your browser</title>
-<meta name="description" content="{esc(data['description'])} Small tools for screenshots, PDFs, subtitles, CSV files, budgets and focus — each one runs on your device and never uploads your file.">
+<meta name="description" content="{esc(data['description'])} Small tools for screenshots, PDFs, audio, GIFs, passport photos, time zones, subtitles, CSV files, budgets and focus — each one runs on your device and never uploads your file.">
 <meta name="robots" content="index,follow">
 <meta property="og:title" content="Free Browser Tools">
 <meta property="og:description" content="{esc(data['description'])}">

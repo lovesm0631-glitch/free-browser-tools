@@ -10,6 +10,8 @@ A few have a one-time Pro upgrade that removes a limit (a watermark, a page cap,
 100% client-side  ·  no account  ·  no upload  ·  no subscription
 ```
 
+**Find it by task:** trim or fade audio without uploading · screen recording to GIF under 8 MB · passport photo 4×6 print sheet · watermark Etsy listing photos · `.cube` LUT from a reference photo · time zone meeting planner · bank statement PDF to Excel · redact a PDF so the text is gone · fix broken Korean CSV encoding · SRT subtitle repair · app icon and favicon set · SVG CSS animation · invoice and quote PDF · event countdown timer · Airbnb Wi-Fi QR sign
+
 - [Design & creators](#design--creators)
 - [Productivity & writing](#productivity--writing)
 - [Business & data](#business--data)
@@ -58,6 +60,36 @@ Paste an SVG and give every animatable element an entrance or loop animation —
 
 `Free:` live preview, CSS copy with a credit comment, one SVG · `Pro $9 once:` clean CSS, animated `.svg` download, five SVGs
 
+### [AudioTrim](https://audiotrim-app.vercel.app) — trim, fade and level audio in the browser
+
+Drop an MP3, WAV, M4A, OGG or FLAC file, drag the ends of the waveform, set a fade and fix the volume, then download a clean WAV or MP3. The audio is decoded, cut, faded and encoded in the tab — there is no upload endpoint.
+
+`Free:` clips up to 3:00, 5 s fades, 16-bit WAV · `Pro $9 once:` no length limit, MP3 192 kbps, 24-bit WAV, normalising, speed, presets
+
+### [CineLUT](https://cinelut-app.vercel.app) — a .cube LUT from a reference frame
+
+Drop a film frame, thumbnail or screenshot. The browser measures its luminance histogram, black and white points, median exposure and highlight colour cast, then proposes exposure, contrast, temperature, tint and saturation and turns them into a 33³ `.cube` LUT with a before/after preview.
+
+`Free:` full analysis and before/after preview · `Pro $9 once:` .cube download, batch presets ZIP (100 / 75 / 50 %) and settings JSON
+
+### [IDPhotoGrid](https://idphotogrid-app.vercel.app) — passport and ID photos at the exact size
+
+Passport, visa and ID photos at the exact millimetre size each country asks for, laid out on a 4 × 6 inch 300 dpi print sheet with cut guides, ready for a pharmacy kiosk or a home printer. The photo never leaves the tab.
+
+`Free:` two sizes, 900 × 600 preview sheet with a watermark · `Pro $7 once:` 13 sizes, 300 dpi sheet without watermark, 2–10 copies, cut guides, background clean-up, offline HTML
+
+### [LoopSnap](https://loopsnap-app.vercel.app) — screen recording → GIF that fits the upload limit
+
+Drop an MP4, WebM or MOV, trim the part that matters, pick the upload limit (Discord 8 MB, Notion 5 MB, X 15 MB, GitHub PR 10 MB, or a size you type), and the GIF is encoded and re-encoded down a quality ladder until the file fits. Everything runs in the tab.
+
+`Free:` 5 s, 480 px, 10 fps, 128 colours, watermark · `Pro $7 once:` 30 s, up to 1080 px at 30 fps, 256 colours, all presets, batch
+
+### [SellerMark](https://sellermark-app.vercel.app) — watermark product photos and page screenshots
+
+Watermarks product photos and page screenshots for digital-product sellers (Etsy, Gumroad, SmartStore): a diagonal tiled mark across the whole page, an optional shop logo, and a 300 DPI PNG / JPG / PDF export. Everything is rendered by the browser.
+
+`Free:` 3 files, 2000 px, PNG with a small credit · `Pro $9 once:` 20 files, full resolution, 300 DPI, logo, PDF (one page per file), ZIP, no credit
+
 ---
 
 ## Productivity & writing
@@ -85,6 +117,12 @@ Mix rain, cafe murmur and brown noise under a pomodoro timer. Every sound is syn
 Build a link page and download a single HTML file with a QR business card and a share image. Host it anywhere, or keep it local.
 
 `Free:` up to four links, with a small line at the bottom · `Pro $7 once:` more links, no line, export extras
+
+### [ZoneSync](https://zonesync-app.vercel.app) — find the meeting hour that works in every timezone
+
+Line up your clients' and teammates' clocks side by side, see the hours that overlap 09:00–18:00 for every city, and copy a meeting proposal with each local time and day already in it. Calculated in the browser from `Intl.DateTimeFormat`.
+
+`Free:` 3 cities, hour overlap, proposal copy · `Pro $7 once:` unlimited cities, team presets, golden-hour search, Slack and e-mail formats, .ics invite, offline copy
 
 ---
 
@@ -125,6 +163,18 @@ Repairs broken Korean encoding (EUC-KR/CP949), unifies dates and phone numbers, 
 Upload dozens of `.xlsx` and `.csv` files from different sources, match columns automatically (`주문일` / `결제일` / `거래일`), drop duplicates and empty rows, and get one table.
 
 `Free:` 2 files, 500 rows in total · `Pro $9 once:` more files and rows
+
+### [LocalStatement](https://localstatement-app.vercel.app) — bank statement PDF → CSV or Excel
+
+Reads a bank or card statement PDF with pdf.js in the tab and groups the text items into columns, then exports the table as CSV or Excel. The PDF is never uploaded.
+
+`Free:` page 1 table and CSV · `Pro $9 once:` every page, .xlsx with numeric cells, CSV of the whole statement
+
+### [HostSign](https://hostsign-app.vercel.app) — guest posters with Wi-Fi QR for rentals and cafés
+
+Guest posters for Airbnb hosts, guesthouses, cafés and shared offices: Wi-Fi, check-in / check-out, parking, bins, house rules and a contact number on one print-ready sheet, with a Wi-Fi QR guests scan instead of typing a password.
+
+`Free:` Classic theme, English labels, 150 dpi PNG, small badge · `Pro $9 once:` 6 themes, 2–3 languages, no badge, logo, 300 dpi PNG, print-ready PDF, one page per room
 
 ---
 
