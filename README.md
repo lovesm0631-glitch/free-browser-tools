@@ -12,7 +12,7 @@ A few have a one-time Pro upgrade that removes a limit (a watermark, a page cap,
 100% client-side  ·  no account  ·  no upload  ·  no subscription
 ```
 
-**Find it by task:** trim or fade audio without uploading · screen recording to GIF under 8 MB · passport photo 4×6 print sheet · watermark Etsy listing photos · `.cube` LUT from a reference photo · time zone meeting planner · bank statement PDF to Excel · redact a PDF so the text is gone · fix broken Korean CSV encoding · SRT subtitle repair · app icon and favicon set · SVG CSS animation · invoice and quote PDF · event countdown timer · Airbnb Wi-Fi QR sign · i18n JSON validator without upload · CSV translation QA · translation placeholder checker
+**Find it by task:** trim or fade audio without uploading · screen recording to GIF under 8 MB · passport photo 4×6 print sheet · watermark Etsy listing photos · `.cube` LUT from a reference photo · time zone meeting planner · bank statement PDF to Excel · redact a PDF so the text is gone · fix broken Korean CSV encoding · SRT subtitle repair · app icon and favicon set · SVG CSS animation · invoice and quote PDF · event countdown timer · Airbnb Wi-Fi QR sign · i18n JSON validator without upload · CSV translation QA · translation placeholder checker · review and CS reply drafts for online sellers
 
 - [Design & creators](#design--creators)
 - [Productivity & writing](#productivity--writing)
@@ -183,6 +183,12 @@ Guest posters for Airbnb hosts, guesthouses, cafés and shared offices: Wi-Fi, c
 Drop `en.json`, `ko.json`, `ja.json` — or one CSV with `key,en,ko,ja` columns — and LocaleGuard flags missing keys, extra keys, empty strings, broken placeholders (`{name}`, `{{count}}`, `%s`, `%d`, `${var}`), broken HTML tags and values left identical to the source, per language, in the browser. Fix a value inline and that key is re-checked at once.
 
 `Free:` 1 base + 2 translated languages, up to 100 keys, all checks and inline fixes · `Pro $9 once:` unlimited languages and keys, fixed-files ZIP, HTML + JSON QA report
+
+### [ReplyDesk](https://cs-reply-assistant.vercel.app) — review and CS reply drafts in your store's voice
+
+Paste a 1-star review, return request, late-delivery complaint or product question and get a reply draft in about 30 seconds. Save the store name, tone and refund/exchange/late-delivery policy once and ReplyDesk writes in that voice — six situations across six channels (Shopify, Etsy, Amazon, SmartStore, Coupang, delivery apps), with Korean, English and Japanese output. Bring your own OpenAI, Claude or Gemini key (it stays in your browser), or try five demo replies without one.
+
+`Free:` 5 demo replies, AI replies with your own API key, 1 brand preset · `Pro $9 once:` unlimited brand presets, banned-word masking, required notice, KO/EN/JA output, CSV batch drafts
 
 ---
 

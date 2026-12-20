@@ -718,6 +718,25 @@
         "placeholder",
         "developer tools"
       ]
+    },
+    {
+      "slug": "replydesk",
+      "name": "ReplyDesk",
+      "url": "https://cs-reply-assistant.vercel.app",
+      "category": "Business & data",
+      "summary": "Paste an angry review, return request or late-delivery complaint and get an on-brand CS reply in about 30 seconds; save the store tone and policies once, use your own OpenAI, Claude or Gemini key, or try 5 free demo replies.",
+      "free": "5 demo replies, unlimited AI replies with your own API key, 1 brand preset",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/cs-reply-pro"
+      },
+      "tags": [
+        "customer service",
+        "review reply",
+        "ecommerce",
+        "ai writing",
+        "shopify"
+      ]
     }
   ]
 }
