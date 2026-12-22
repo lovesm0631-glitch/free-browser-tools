@@ -12,9 +12,10 @@ A few have a one-time Pro upgrade that removes a limit (a watermark, a page cap,
 100% client-side  ·  no account  ·  no upload  ·  no subscription
 ```
 
-**Find it by task:** trim or fade audio without uploading · screen recording to GIF under 8 MB · passport photo 4×6 print sheet · watermark Etsy listing photos · `.cube` LUT from a reference photo · time zone meeting planner · bank statement PDF to Excel · redact a PDF so the text is gone · fix broken Korean CSV encoding · SRT subtitle repair · app icon and favicon set · SVG CSS animation · invoice and quote PDF · event countdown timer · Airbnb Wi-Fi QR sign · i18n JSON validator without upload · CSV translation QA · translation placeholder checker · review and CS reply drafts for online sellers
+**Find it by task:** trim or fade audio without uploading · screen recording to GIF under 8 MB · passport photo 4×6 print sheet · watermark Etsy listing photos · `.cube` LUT from a reference photo · time zone meeting planner · bank statement PDF to Excel · redact a PDF so the text is gone · fix broken Korean CSV encoding · SRT subtitle repair · app icon and favicon set · SVG CSS animation · invoice and quote PDF · event countdown timer · Airbnb Wi-Fi QR sign · i18n JSON validator without upload · CSV translation QA · translation placeholder checker · review and CS reply drafts for online sellers · unused CSS in a real browser · contract V1 vs V2 redline · family memoir PDF · Korean half-day annual leave calculator
 
 - [Design & creators](#design--creators)
+- [Developer tools](#developer-tools)
 - [Productivity & writing](#productivity--writing)
 - [Business & data](#business--data)
 - [Also in Korean](#also-in-korean)
@@ -91,6 +92,16 @@ Drop an MP4, WebM or MOV, trim the part that matters, pick the upload limit (Dis
 Watermarks product photos and page screenshots for digital-product sellers (Etsy, Gumroad, SmartStore): a diagonal tiled mark across the whole page, an optional shop logo, and a 300 DPI PNG / JPG / PDF export. Everything is rendered by the browser.
 
 `Free:` 3 files, 2000 px, PNG with a small credit · `Pro $9 once:` 20 files, full resolution, 300 DPI, logo, PDF (one page per file), ZIP, no credit
+
+---
+
+## Developer tools
+
+### [CSS X-Ray](https://cssxray.vercel.app) — find the CSS you can actually delete
+
+Renders your HTML and CSS in a real browser at 1920, 768 and 375 px, explores click, hover, focus and scroll states, and sorts every rule into Verified unused, Review or Used with evidence for each selector. Only Verified unused is removed; Review keeps dynamic patterns, state pseudo-classes, print and `prefers-*` blocks. Download the cleaned CSS, diff, safelist and a self-contained report. The CLI runs the same checks with real page scripts and a hover sweep; a GitHub Action and SARIF output are included. Nothing is uploaded.
+
+`Free:` 1 page, 3 viewports, state sweep, cleaned CSS + report downloads · `Pro $9 once:` multi-page crawl, Tailwind ↔ CSS bridge, render / pixel guard, PDF report, CI gate
 
 ---
 
@@ -190,6 +201,12 @@ Paste a 1-star review, return request, late-delivery complaint or product questi
 
 `Free:` 5 demo replies, AI replies with your own API key, 1 brand preset · `Pro $9 once:` unlimited brand presets, banned-word masking, required notice, KO/EN/JA output, CSV batch drafts
 
+### [ClauseDiff](https://clausediff-app.vercel.app) — contract V1 vs V2 redline without uploading
+
+Drop the original and the revised contract, quote or terms (PDF, DOCX or TXT) and see changed words as red and green lines. Amounts, dates, deadlines, obligation words, liability, penalty, termination, scope and other changes get a risk tag, and the file never leaves the tab. It is a text comparison tool, not legal advice.
+
+`Free:` change summary + the first 3 changed clauses in detail · `Pro $9 once:` every changed clause, print/PDF redline report, CSV checklist, HTML report
+
 ---
 
 ## Also in Korean
@@ -212,6 +229,8 @@ The same studio builds Korean-first tools. Each one runs the same way — in the
 | [AdWatch](https://adwatch-kr.vercel.app) | Checks ad and product copy for banned claims | 1,000 characters | $12 once |
 | [LegalKit](https://legal-devtools-kr.vercel.app/en) | Privacy policy, terms and cookie policy generators plus developer utilities | all six generators | $9 once |
 | [Seller Margin](https://seller-margin-calc-cyan.vercel.app) | Margin calculator for Korean marketplaces and delivery apps | all features | free |
+| [LifeBook](https://lifebook-pro.vercel.app) | Family memoir builder: 20 / 45 / 100 interview questions, old photos and a timeline → print-ready PDF and EPUB (English at `/en`) | 1 person, core 20-question course, preview PDF | $9 once |
+| [HalfDayLeave](https://halfdayleave.vercel.app) | 2027 half-day annual leave calculator: usage count and limit (10 half-days), remaining days and hours, part-time pro-rata leave, use-promotion deadlines, employment-rule clause wording | all features | free |
 
 ---
 

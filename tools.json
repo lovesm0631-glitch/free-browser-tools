@@ -2,7 +2,7 @@
   "name": "Free Browser Tools",
   "description": "Small web tools that run entirely in your browser — no sign-up, no upload, no install.",
   "homepage": "https://lovesm0631-glitch.github.io/free-browser-tools/",
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "tools": [
     {
       "slug": "quickmock",
@@ -210,6 +210,27 @@
         "product photo",
         "pdf",
         "seller"
+      ]
+    },
+    {
+      "slug": "cssxray",
+      "name": "CSS X-Ray",
+      "url": "https://cssxray.vercel.app",
+      "category": "Developer tools",
+      "summary": "Renders your HTML and CSS in a real browser at 1920, 768 and 375 px, explores click, hover, focus and scroll states, and sorts every CSS rule into Verified unused, Review or Used with evidence — then exports the cleaned CSS, diff, safelist and report. CLI and GitHub Action included.",
+      "free": "1 page, 3 viewports, state sweep, cleaned CSS + report downloads",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/cssxray-pro"
+      },
+      "tags": [
+        "css",
+        "unused css",
+        "purgecss",
+        "tailwind",
+        "css coverage",
+        "developer tools",
+        "cli"
       ]
     },
     {
@@ -736,6 +757,65 @@
         "ecommerce",
         "ai writing",
         "shopify"
+      ]
+    },
+    {
+      "slug": "clausediff",
+      "name": "ClauseDiff",
+      "url": "https://clausediff-app.vercel.app",
+      "category": "Business & data",
+      "summary": "Drop a contract or quote V1 and V2 (PDF, DOCX or TXT) and see changed words as red and green lines, with risk tags on amounts, dates, deadlines, obligations, liability, penalty, termination and scope changes — in the browser, no upload.",
+      "free": "Change summary + the first 3 changed clauses in detail",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/clausediff-pro"
+      },
+      "tags": [
+        "contract",
+        "redline",
+        "diff",
+        "pdf",
+        "docx",
+        "legal",
+        "freelance"
+      ]
+    },
+    {
+      "slug": "lifebook",
+      "name": "LifeBook",
+      "url": "https://lifebook-pro.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Family memoir builder: interview a parent with 20, 45 or 100 Korean questions (English at /en), add old photos and a timeline, and export a print-ready PDF at 300 dpi with 3 mm bleed or an EPUB — stored only in the browser.",
+      "free": "1 person, core 20-question course (25 questions), 10 photos, preview PDF with watermark",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/lifestory-pro"
+      },
+      "tags": [
+        "memoir",
+        "family",
+        "book",
+        "pdf",
+        "epub",
+        "interview",
+        "korea"
+      ]
+    },
+    {
+      "slug": "halfdayleave",
+      "name": "HalfDayLeave",
+      "url": "https://halfdayleave.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Korean calculator for the 2027 half-day annual leave rule: half-day usage count and the annual limit (10 half-days), remaining leave in days and hours, part-time pro-rata leave, use-promotion deadlines and the employment-rule clause wording — in the browser.",
+      "free": "All features",
+      "pro": null,
+      "tags": [
+        "annual leave",
+        "half day",
+        "korea",
+        "hr",
+        "calculator",
+        "labor law"
       ]
     }
   ]
