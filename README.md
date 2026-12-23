@@ -12,7 +12,7 @@ A few have a one-time Pro upgrade that removes a limit (a watermark, a page cap,
 100% client-side  ·  no account  ·  no upload  ·  no subscription
 ```
 
-**Find it by task:** trim or fade audio without uploading · screen recording to GIF under 8 MB · passport photo 4×6 print sheet · watermark Etsy listing photos · `.cube` LUT from a reference photo · time zone meeting planner · bank statement PDF to Excel · redact a PDF so the text is gone · fix broken Korean CSV encoding · SRT subtitle repair · app icon and favicon set · SVG CSS animation · invoice and quote PDF · event countdown timer · Airbnb Wi-Fi QR sign · i18n JSON validator without upload · CSV translation QA · translation placeholder checker · review and CS reply drafts for online sellers · unused CSS in a real browser · contract V1 vs V2 redline · family memoir PDF · Korean half-day annual leave calculator
+**Find it by task:** trim or fade audio without uploading · screen recording to GIF under 8 MB · passport photo 4×6 print sheet · watermark Etsy listing photos · `.cube` LUT from a reference photo · time zone meeting planner · bank statement PDF to Excel · redact a PDF so the text is gone · fix broken Korean CSV encoding · SRT subtitle repair · app icon and favicon set · SVG CSS animation · invoice and quote PDF · event countdown timer · Airbnb Wi-Fi QR sign · i18n JSON validator without upload · CSV translation QA · translation placeholder checker · review and CS reply drafts for online sellers · unused CSS in a real browser · contract V1 vs V2 redline · family memoir PDF · Korean half-day annual leave calculator · design tokens from a live page · Korean lease-expiry notice deadline calculator
 
 - [Design & creators](#design--creators)
 - [Developer tools](#developer-tools)
@@ -102,6 +102,12 @@ Watermarks product photos and page screenshots for digital-product sellers (Etsy
 Renders your HTML and CSS in a real browser at 1920, 768 and 375 px, explores click, hover, focus and scroll states, and sorts every rule into Verified unused, Review or Used with evidence for each selector. Only Verified unused is removed; Review keeps dynamic patterns, state pseudo-classes, print and `prefers-*` blocks. Download the cleaned CSS, diff, safelist and a self-contained report. The CLI runs the same checks with real page scripts and a hover sweep; a GitHub Action and SARIF output are included. Nothing is uploaded.
 
 `Free:` 1 page, 3 viewports, state sweep, cleaned CSS + report downloads · `Pro $9 once:` multi-page crawl, Tailwind ↔ CSS bridge, render / pixel guard, PDF report, CI gate
+
+### [TokenSnap](https://tokensnap-app.vercel.app) — design tokens from any live page
+
+Reads the styles a page actually applied with `getComputedStyle` — colors with usage counts and OKLCH values, semantic roles, a Tailwind-anchored type scale, 4px spacing, radii and shadows — and exports CSS variables, a Tailwind v3 `tailwind.config.js`, a Tailwind v4 `@theme` block, W3C Design Tokens (DTCG) JSON and Figma Variables JSON (Variables REST shape). Three ways in: a one-click bookmarklet, pasting CSS/HTML or dropping a file, or a built-in SaaS landing sample. Everything runs in the tab; the only server call is the license check.
+
+`Free:` top 8 colors + CSS variables snippet, bookmarklet, paste/drop, sample · `Pro $9 once:` every color with OKLCH and semantic names, full type / spacing / radius / shadow scales, all five exports and a ZIP
 
 ---
 
@@ -231,6 +237,7 @@ The same studio builds Korean-first tools. Each one runs the same way — in the
 | [Seller Margin](https://seller-margin-calc-cyan.vercel.app) | Margin calculator for Korean marketplaces and delivery apps | all features | free |
 | [LifeBook](https://lifebook-pro.vercel.app) | Family memoir builder: 20 / 45 / 100 interview questions, old photos and a timeline → print-ready PDF and EPUB (English at `/en`) | 1 person, core 20-question course, preview PDF | $9 once |
 | [HalfDayLeave](https://halfdayleave.vercel.app) | 2027 half-day annual leave calculator: usage count and limit (10 half-days), remaining days and hours, part-time pro-rata leave, use-promotion deadlines, employment-rule clause wording | all features | free |
+| [JeonseGuard (전세지킴이)](https://jeonseguard-app.vercel.app) | Korean lease-expiry calculator: implied-renewal notice deadline, certified-mail send dates, renewal-claim window, termination effective date, 4 notice letters, 15-item checklist → A4 PDF | all calculations, Kakao/SMS wording, checklist, 1-page watermarked PDF preview | $9 once for watermark-free PDFs + ZIP |
 
 ---
 

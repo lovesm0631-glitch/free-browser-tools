@@ -2,7 +2,7 @@
   "name": "Free Browser Tools",
   "description": "Small web tools that run entirely in your browser — no sign-up, no upload, no install.",
   "homepage": "https://lovesm0631-glitch.github.io/free-browser-tools/",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "tools": [
     {
       "slug": "quickmock",
@@ -231,6 +231,27 @@
         "css coverage",
         "developer tools",
         "cli"
+      ]
+    },
+    {
+      "slug": "tokensnap",
+      "name": "TokenSnap",
+      "url": "https://tokensnap-app.vercel.app",
+      "category": "Developer tools",
+      "summary": "Reads the styles a live page actually applied with getComputedStyle — colors with usage counts and OKLCH values, semantic roles, a Tailwind-anchored type scale, 4px spacing, radii and shadows — and exports CSS variables, a Tailwind v3 tailwind.config.js, a Tailwind v4 @theme block, W3C Design Tokens (DTCG) JSON and Figma Variables JSON. Bookmarklet, CSS/HTML paste or a built-in sample; nothing is uploaded.",
+      "free": "Top 8 colors + CSS variables snippet, bookmarklet, paste/drop, built-in sample",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/tokensnap-pro"
+      },
+      "tags": [
+        "design tokens",
+        "css",
+        "tailwind",
+        "figma",
+        "w3c",
+        "developer tools",
+        "bookmarklet"
       ]
     },
     {
@@ -816,6 +837,28 @@
         "hr",
         "calculator",
         "labor law"
+      ]
+    },
+    {
+      "slug": "jeonseguard",
+      "name": "JeonseGuard (전세지킴이)",
+      "url": "https://jeonseguard-app.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Korean tenancy calculator for jeonse and monthly leases: from the contract expiry date it works back to the implied-renewal notice deadline (2 months, or 1 month for contracts before 2020-12-10), certified-mail send dates (10 / 7 days before), the renewal-claim window, 3-month termination effective dates, 4 situation-specific notice letters, a 15-item move-out and fraud-prevention checklist, and A4 certified-mail PDFs — all in the browser, nothing stored or sent.",
+      "free": "All calculations, Kakao/SMS wording, checklist (15 items), 1-page watermarked PDF preview",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/jeonseguard-pro"
+      },
+      "tags": [
+        "jeonse",
+        "korea",
+        "lease",
+        "notice",
+        "certified mail",
+        "pdf",
+        "tenant",
+        "housing"
       ]
     }
   ]
