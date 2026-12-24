@@ -109,6 +109,12 @@ Reads the styles a page actually applied with `getComputedStyle` — colors with
 
 `Free:` top 8 colors + CSS variables snippet, bookmarklet, paste/drop, sample · `Pro $9 once:` every color with OKLCH and semantic names, full type / spacing / radius / shadow scales, all five exports and a ZIP
 
+### [EnvGuard](https://envguard-app.vercel.app) — catch .env secrets before they ship, then share them encrypted
+
+Paste or drop a `.env` file and EnvGuard scans it line by line against 82 real API-key, token and credential patterns (AWS, OpenAI, Anthropic, Stripe, Supabase, Vercel, GitHub, Slack, Google, database URLs and more) plus Shannon-entropy detection, with severity, masked values and fix advice. Compare two environments (Pro: up to four) for missing keys, empty values and format mismatches such as localhost vs remote or test vs live keys, turn every real value into a commit-safe `env.example`, and build a password-encrypted team share file — PBKDF2-SHA-256 250,000 iterations → AES-256-GCM — delivered as a standalone offline HTML file or a `#b=` link whose ciphertext never reaches the server. Everything runs in the tab; the only server call is the license check.
+
+`Free:` leak scan for the first 40 variables per file, 2-file diff, `env.example` for the primary file, decrypt any received bundle · `Pro $9 once:` unlimited variables (up to 5,000 / 2 MB per file), 4-file compare, unlimited encrypted share bundles, `env.example` ZIP, JSON report
+
 ---
 
 ## Productivity & writing
@@ -238,6 +244,7 @@ The same studio builds Korean-first tools. Each one runs the same way — in the
 | [LifeBook](https://lifebook-pro.vercel.app) | Family memoir builder: 20 / 45 / 100 interview questions, old photos and a timeline → print-ready PDF and EPUB (English at `/en`) | 1 person, core 20-question course, preview PDF | $9 once |
 | [HalfDayLeave](https://halfdayleave.vercel.app) | 2027 half-day annual leave calculator: usage count and limit (10 half-days), remaining days and hours, part-time pro-rata leave, use-promotion deadlines, employment-rule clause wording | all features | free |
 | [JeonseGuard (전세지킴이)](https://jeonseguard-app.vercel.app) | Korean lease-expiry calculator: implied-renewal notice deadline, certified-mail send dates, renewal-claim window, termination effective date, 4 notice letters, 15-item checklist → A4 PDF | all calculations, Kakao/SMS wording, checklist, 1-page watermarked PDF preview | $9 once for watermark-free PDFs + ZIP |
+| [LeaveGuard (퇴사지킴이)](https://leaveguard-web.vercel.app) | Korean resignation calculator: health-insurance (임의계속가입 vs regional) comparison with application deadline D-day, 2027 unemployment benefit, severance pay and unused annual leave estimates, 16-item exit checklist, 7 HR request messages → printable A4 PDFs | all calculations, comparison and timeline, checklist, 1-page watermarked PDF preview | $9 once for watermark-free PDFs (resignation letter, handover, NDA acknowledgement) + ZIP |
 
 ---
 

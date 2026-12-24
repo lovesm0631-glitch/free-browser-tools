@@ -2,7 +2,7 @@
   "name": "Free Browser Tools",
   "description": "Small web tools that run entirely in your browser — no sign-up, no upload, no install.",
   "homepage": "https://lovesm0631-glitch.github.io/free-browser-tools/",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "tools": [
     {
       "slug": "quickmock",
@@ -859,6 +859,49 @@
         "pdf",
         "tenant",
         "housing"
+      ]
+    },
+    {
+      "slug": "envguard",
+      "name": "EnvGuard",
+      "url": "https://envguard-app.vercel.app",
+      "category": "Developer tools",
+      "summary": "Paste or drop a .env file to catch 82 kinds of leaked API key, token and password patterns plus high-entropy secrets, line by line with masked values; diff 2 (Pro: up to 4) environment files for missing keys, empty values and format mismatches (localhost vs remote, test vs live), one-click a commit-safe .env.example, and build a password-encrypted share HTML or link with PBKDF2-SHA-256 + AES-256-GCM that opens offline. Everything runs in the tab; no upload.",
+      "free": "Leak scan for the first 40 variables per file, 2-file env diff, env.example for the primary file, decrypt any received bundle",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/envguard-pro"
+      },
+      "tags": [
+        "env",
+        "dotenv",
+        "secrets",
+        "security",
+        "encryption",
+        "developer tools",
+        "privacy"
+      ]
+    },
+    {
+      "slug": "leaveguard",
+      "name": "LeaveGuard (퇴사지킴이)",
+      "url": "https://leaveguard-web.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Korean resignation calculator: compare workplace vs regional health-insurance premiums and voluntary continuation (임의계속가입) with the application deadline D-day, estimate 2027 unemployment benefit, severance pay and unused-annual-leave pay, work through a 16-item exit checklist and 7 HR request messages, and generate printable A4 PDFs (resignation letter, handover document, NDA acknowledgement) — all in the browser, nothing stored or sent.",
+      "free": "All calculations, health-insurance comparison and timeline, 16-item checklist, 1-page watermarked PDF preview",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/leaveguard-pro"
+      },
+      "tags": [
+        "korea",
+        "resignation",
+        "severance",
+        "unemployment",
+        "health insurance",
+        "pdf",
+        "hr",
+        "checklist"
       ]
     }
   ]
