@@ -2,7 +2,7 @@
   "name": "Free Browser Tools",
   "description": "Small web tools that run entirely in your browser — no sign-up, no upload, no install.",
   "homepage": "https://lovesm0631-glitch.github.io/free-browser-tools/",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "tools": [
     {
       "slug": "quickmock",
@@ -902,6 +902,72 @@
         "pdf",
         "hr",
         "checklist"
+      ]
+    },
+    {
+      "slug": "geoaudit",
+      "name": "GEOAudit",
+      "url": "https://geoaudit-app.vercel.app",
+      "category": "Developer tools",
+      "summary": "Paste robots.txt, landing page HTML or Markdown and llms.txt to check how 15 AI crawlers (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot and more) treat your site under RFC 9309 rules, score GEO citation readiness out of 100 across 25 checks — crawler access, llms.txt structure, JSON-LD validation, answer-ready content and metadata — and list every fix with concrete advice. Everything runs in the tab; no upload.",
+      "free": "GEO score (0–100), 15-crawler AI access report, all 25 checks with fixes, one basic robots.txt snippet, Try Sample SaaS demo",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/geoaudit-pro"
+      },
+      "tags": [
+        "geo",
+        "ai search",
+        "seo",
+        "llms.txt",
+        "robots.txt",
+        "json-ld",
+        "developer tools",
+        "privacy"
+      ]
+    },
+    {
+      "slug": "refundguard",
+      "name": "RefundGuard (환불지킴이)",
+      "url": "https://refundguard-web.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Korean mid-term cancellation refund calculator for gyms, PT, pilates, academies, beauty salons and dermatology clinics: enter the amount paid, days or sessions used and what the provider offered, and it works out the statutory refund and penalty under the Korea Fair Trade Commission's Consumer Dispute Resolution Standards (used portion + 10% cap, or academy 1/3·1/2 brackets), the gap from the provider's offer, and whether credit-card installment defense (할부항변권) applies — all in the browser, nothing stored or sent.",
+      "free": "All calculations, used-portion and 10% penalty breakdown, gap vs the provider's offer, installment-defense check, 1 Kakao notice preview (watermarked, amounts masked)",
+      "pro": {
+        "price": "9,900 KRW once",
+        "url": "https://hongsam0.gumroad.com/l/refundguard-pro"
+      },
+      "tags": [
+        "korea",
+        "refund",
+        "cancellation",
+        "consumer",
+        "penalty",
+        "installment",
+        "pdf",
+        "calculator"
+      ]
+    },
+    {
+      "slug": "planguard",
+      "name": "PlanGuard (통신비지킴이)",
+      "url": "https://planguard-web.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Korean phone-plan savings calculator: enter the carrier's estimated early-termination penalty, your current monthly bill and months left on the contract to get the monthly saving, break-even month, 12/24-month net savings, a switch-now-vs-wait verdict and a 24-month cumulative comparison chart, plus a 15-line retention-call script and checklists. Everything runs in the browser; nothing stored or sent.",
+      "free": "Full calculation, verdict badge, 24-month chart, 3 key checklist items, 1-page watermarked PDF preview",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/planguard-pro"
+      },
+      "tags": [
+        "korea",
+        "phone plan",
+        "telecom",
+        "mvno",
+        "penalty",
+        "savings",
+        "calculator",
+        "pdf"
       ]
     }
   ]
