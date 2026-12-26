@@ -1013,6 +1013,94 @@
         "korea",
         "printable"
       ]
+    },
+    {
+      "slug": "clinicsign",
+      "name": "ClinicSign Studio (메디사인 스튜디오)",
+      "url": "https://clinicsign-web-kr.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Korean clinic front-desk print studio: type the clinic name, department, phone, hours and QR link once and generate 30 in-clinic notice templates in the browser — 10 A4 posters (hours, closed days, insurance documents, parking, Wi-Fi, visit order, booking with QR), 13 A4 aftercare notice sheets with editable wording (dental, skin, Korean medicine, pediatrics, physiotherapy, pharmacy) and 7 square 1080×1080 notice images, with a locally drawn QR code, 6 colour themes and live preview. Nothing uploaded; an in-clinic notice disclaimer is printed on every sheet.",
+      "free": "2 template downloads with a watermark band (hours poster, basic aftercare sheet), preview of all 30 templates, 6 themes",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/clinicsign-pro"
+      },
+      "tags": [
+        "korea",
+        "clinic",
+        "dental",
+        "poster",
+        "aftercare",
+        "qr",
+        "pdf",
+        "printable"
+      ]
+    },
+    {
+      "slug": "medipacket",
+      "name": "MediPacket (메디패킷)",
+      "url": "https://medipacket-web.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Korean insurance-claim packet builder for patients: drop photos or PDFs of hospital receipts, itemized bills, prescriptions and admission certificates, black-box or mosaic-mask personal details on the canvas, rotate and sharpen, add visit date·hospital·amount memos, and export one A4 PDF with a cover summary table. Also estimates indemnity-insurance (실손) benefits for the 1st–5th generation plans, a 3-year claim-expiry D-day and claim checklists. Runs entirely in the browser; nothing uploaded.",
+      "free": "Masking and correction, merged PDF up to 3 pages with simple cover and watermark, 1-click sample, expense helper",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/medipacket-pro"
+      },
+      "tags": [
+        "korea",
+        "insurance",
+        "medical",
+        "receipt",
+        "redaction",
+        "pdf",
+        "privacy",
+        "claim"
+      ]
+    },
+    {
+      "slug": "mediclose",
+      "name": "MediClose (메디클로즈)",
+      "url": "https://mediclose-web.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Korean clinic end-of-day reconciliation: compare the EMR receipts CSV/TSV (or a pasted table) with the card terminal sales CSV — auto encoding (UTF-8/EUC-KR) and column mapping, then match by date, amount and time (within 45 minutes) to flag amount differences, cash/transfer items to confirm, chart-only or terminal-only rows, missing cancellations and duplicate suspects. Export a daily A4 close sheet, or a monthly report and mismatch CSV with Pro, and keep a certificate-issue log and callback queue. In the browser only.",
+      "free": "Unlimited sample, 30 own rows a day, mismatch review, watermarked daily PDF, boards of 10 items each",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/mediclose-pro"
+      },
+      "tags": [
+        "korea",
+        "clinic",
+        "reconciliation",
+        "accounting",
+        "csv",
+        "daily close",
+        "dental",
+        "pdf"
+      ]
+    },
+    {
+      "slug": "tagprint",
+      "name": "TagPrint (태그프린트)",
+      "url": "https://tagprint-web.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Korean A4 label-sheet printer for pharmacies, clinics and small shops: pick a sheet (12, 18, 24 or 40 labels), a preset (pharmacy price tags, dosage stickers, expiry and refrigerator warnings, specimen storage, clinic QR stickers, shelf price tags) and type or paste rows — it lays out the labels with locally generated QR codes, an A4 SVG preview that matches the PDF, mm-level margin and gap tuning and optional dashed cut lines. In the browser only; nothing uploaded.",
+      "free": "4 presets, editing and preview, 12-up and 24-up single A4 page with a small watermark, QR codes, paste and repeat fill",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/tagprint-pro"
+      },
+      "tags": [
+        "korea",
+        "labels",
+        "pharmacy",
+        "clinic",
+        "sticker",
+        "qr",
+        "pdf",
+        "print"
+      ]
     }
   ]
 }
