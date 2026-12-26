@@ -2,7 +2,7 @@
   "name": "Free Browser Tools",
   "description": "Small web tools that run entirely in your browser — no sign-up, no upload, no install.",
   "homepage": "https://lovesm0631-glitch.github.io/free-browser-tools/",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "tools": [
     {
       "slug": "quickmock",
@@ -968,6 +968,50 @@
         "savings",
         "calculator",
         "pdf"
+      ]
+    },
+    {
+      "slug": "planforge",
+      "name": "PlanForge 2027",
+      "url": "https://planforge-web.vercel.app",
+      "category": "Also in Korean",
+      "summary": "2027 digital & print planner studio: pick one of 6 cover themes, type a name and a word for the year, and build a 2027 planner PDF for GoodNotes, Notability and Samsung Notes (or A4 print) right in the browser — 8 sections, up to 112 pages, real PDF hyperlinks (cover→contents, section tabs, month tabs, month↔week, date→week), Korean 2027 holidays built in, and every internal link verified after the build. English UI included. Nothing uploaded.",
+      "free": "Free January 2027 sample (12 pages, watermark-free, working links), 6 themes, 3 formats, week start, holiday calendar",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/planforge-2027-pro"
+      },
+      "tags": [
+        "planner",
+        "2027",
+        "pdf",
+        "goodnotes",
+        "hyperlinks",
+        "calendar",
+        "korea",
+        "printable"
+      ]
+    },
+    {
+      "slug": "playsheet",
+      "name": "PlaySheet (하루한장 스튜디오)",
+      "url": "https://playsheet-web.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Korean winter-break worksheet maker for parents of ages 5–7 and grades 1–2: type the child's name and level and generate an A4 PDF worksheet pack — Hangul tracing, arithmetic (with a parent answer key), mazes and dot-to-dots, first English words and a daily schedule with a praise-stamp board. Fresh problems every shuffle, 100% in the browser, nothing uploaded.",
+      "free": "3-page mixed sample PDF (Hangul 1, math 1, maze 1) with watermark, live preview, level and course presets",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/playsheet-pro"
+      },
+      "tags": [
+        "kids",
+        "worksheets",
+        "hangul",
+        "math",
+        "homeschool",
+        "pdf",
+        "korea",
+        "printable"
       ]
     }
   ]
