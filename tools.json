@@ -2,7 +2,7 @@
   "name": "Free Browser Tools",
   "description": "Small web tools that run entirely in your browser — no sign-up, no upload, no install.",
   "homepage": "https://lovesm0631-glitch.github.io/free-browser-tools/",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "tools": [
     {
       "slug": "quickmock",
@@ -1100,6 +1100,49 @@
         "qr",
         "pdf",
         "print"
+      ]
+    },
+    {
+      "slug": "taxdefense",
+      "name": "TaxDefense 2027 (택스디펜스)",
+      "url": "https://taxdefense-web.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Korean year-end tax defense studio for the 2026 tax year: an OX checker for dependent eligibility and over-claim penalty risk (income, age, cohabitation, duplicate claims, disability), a checklist and one-click request messages for the seven deductions often missing from the simplified service (rent, glasses and contact lenses, school uniforms, preschool academy fees, donations, extra disability deduction, hearing aids and medical devices), and an A4 evidence PDF compiler with a cover summary table. Pro opens all 7 items, unlimited packets with no watermark and a five-year amended-return guide with a blank form. Runs in the browser; nothing uploaded.",
+      "free": "Full dependent OX checker, 2 missing-deduction items (rent, glasses) with 2 request messages, merged PDF up to 2 items with watermark, sample family and 7-item sample",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/taxdefense-pro"
+      },
+      "tags": [
+        "korea",
+        "tax",
+        "year-end tax",
+        "deduction",
+        "pdf",
+        "checklist",
+        "finance"
+      ]
+    },
+    {
+      "slug": "receiptbook",
+      "name": "ReceiptBook (리시트북)",
+      "url": "https://receiptbook-web.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Korean receipt organizer that runs entirely in the browser: drop phone photos (JPG, PNG, WebP), auto-fix EXIF orientation and rotate, drag to mask card and approval numbers (black box, mosaic, blur), tag date·merchant·amount·category, sort by date, preview standard file names (YYYY-MM-DD_merchant_amount.jpg) and export an A4 receipt packet PDF (4-up or 2-up) with an expense summary cover page. Pro adds unlimited pages with no watermark, 2-up layout, category subtotals and total, CSV, a print sheet and a ZIP of standardized JPG names.",
+      "free": "Sample of 6 receipts, EXIF fix, rotate, black-box and mosaic masking, tags, date sort, file-name preview, 4-up merged PDF up to 4 receipts with watermark, summary preview",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/receiptbook-pro"
+      },
+      "tags": [
+        "korea",
+        "receipt",
+        "expense",
+        "masking",
+        "pdf",
+        "finance",
+        "small business",
+        "redaction"
       ]
     }
   ]
