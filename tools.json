@@ -2,7 +2,7 @@
   "name": "Free Browser Tools",
   "description": "Small web tools that run entirely in your browser — no sign-up, no upload, no install.",
   "homepage": "https://lovesm0631-glitch.github.io/free-browser-tools/",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "tools": [
     {
       "slug": "quickmock",
@@ -1245,6 +1245,42 @@
         "orders",
         "small business",
         "pdf"
+      ]
+    },
+    {
+      "slug": "prism",
+      "name": "Prism",
+      "url": "https://thamaraiselvans2005.github.io/prism/",
+      "category": "Developer tools",
+      "summary": "Compare two translation JSON files in the browser: empty translations, missing keys, extra keys, type changes and placeholder differences ({amount}, {name}, %s) are listed with their key path — the files stay on your device. Also shows whether a checkout label fits at 200% text size in five languages.",
+      "free": "All checks — sample and your own UTF-8 JSON files up to 1 MiB each, placeholder and missing-key checks, text-overflow demo in 5 languages",
+      "pro": null,
+      "tags": [
+        "i18n",
+        "translation",
+        "json",
+        "localization",
+        "placeholder",
+        "developer tools"
+      ]
+    },
+    {
+      "slug": "sku-check",
+      "name": "SKU Check",
+      "url": "https://0xriiio.github.io/sku-check/",
+      "category": "Business & data",
+      "summary": "Compare a store export with a supplier stock list by SKU in the browser: changed quantities, store-only and supplier-only items, duplicate SKUs, blank SKUs and invalid stock — pick the SKU and quantity columns for each file, filter the report and save the full result as CSV. Files stay on your device; no signup or upload.",
+      "free": "All features — Try fictional data, column mapping, filters, the full CSV report and a downloadable offline HTML copy",
+      "pro": null,
+      "tags": [
+        "csv",
+        "sku",
+        "inventory",
+        "stock",
+        "spreadsheet",
+        "compare",
+        "ecommerce",
+        "small business"
       ]
     }
   ]

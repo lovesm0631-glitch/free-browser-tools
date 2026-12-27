@@ -12,7 +12,7 @@ A few have a one-time Pro upgrade that removes a limit (a watermark, a page cap,
 100% client-side  ·  no account  ·  no upload  ·  no subscription
 ```
 
-**Find it by task:** trim or fade audio without uploading · screen recording to GIF under 8 MB · passport photo 4×6 print sheet · watermark Etsy listing photos · `.cube` LUT from a reference photo · time zone meeting planner · bank statement PDF to Excel · redact a PDF so the text is gone · fix broken Korean CSV encoding · SRT subtitle repair · app icon and favicon set · SVG CSS animation · invoice and quote PDF · event countdown timer · Airbnb Wi-Fi QR sign · i18n JSON validator without upload · CSV translation QA · translation placeholder checker · review and CS reply drafts for online sellers · unused CSS in a real browser · contract V1 vs V2 redline · family memoir PDF · Korean half-day annual leave calculator · design tokens from a live page · Korean lease-expiry notice deadline calculator · AI search (GEO) crawler audit · Korean refund calculator · Korean phone-plan savings calculator · 2027 GoodNotes planner with real PDF hyperlinks · Korean winter-break worksheet maker (Hangul, math, mazes) · clinic hours and aftercare posters (dental, skin, Korean medicine) · hospital receipt masking and insurance-claim PDF bundle · clinic daily close reconciliation (EMR vs card terminal) · A4 label sheets for pharmacies and clinics (price tags, dosage stickers, QR)
+**Find it by task:** trim or fade audio without uploading · screen recording to GIF under 8 MB · passport photo 4×6 print sheet · watermark Etsy listing photos · `.cube` LUT from a reference photo · time zone meeting planner · bank statement PDF to Excel · redact a PDF so the text is gone · fix broken Korean CSV encoding · SRT subtitle repair · app icon and favicon set · SVG CSS animation · invoice and quote PDF · event countdown timer · Airbnb Wi-Fi QR sign · i18n JSON validator without upload · CSV translation QA · translation placeholder checker · review and CS reply drafts for online sellers · unused CSS in a real browser · contract V1 vs V2 redline · family memoir PDF · Korean half-day annual leave calculator · design tokens from a live page · Korean lease-expiry notice deadline calculator · AI search (GEO) crawler audit · Korean refund calculator · Korean phone-plan savings calculator · 2027 GoodNotes planner with real PDF hyperlinks · Korean winter-break worksheet maker (Hangul, math, mazes) · clinic hours and aftercare posters (dental, skin, Korean medicine) · hospital receipt masking and insurance-claim PDF bundle · clinic daily close reconciliation (EMR vs card terminal) · A4 label sheets for pharmacies and clinics (price tags, dosage stickers, QR) · compare two translation JSON files in the browser · compare a store export with a supplier stock list by SKU
 
 - [Design & creators](#design--creators)
 - [Developer tools](#developer-tools)
@@ -121,6 +121,12 @@ Paste your `robots.txt`, landing page HTML (or Markdown) and `llms.txt` and GEOA
 
 `Free:` GEO score, 15-crawler AI access report, all 25 checks with fixes, one basic `robots.txt` snippet, one-click sample · `Pro $9 once:` GEO Fix Pack — complete `llms.txt` and `llms-full.txt`, AI-friendly `robots.txt` for all 15 crawlers, JSON-LD blocks (SoftwareApplication + Organization + FAQPage), verification checklist and ZIP
 
+### [Prism](https://thamaraiselvans2005.github.io/prism/) — find missing keys and broken placeholders in translation JSON
+
+Open **Compare translation files**, pick a source and a translation JSON (or try the built-in sample) and Prism lists empty translations, missing keys, extra keys, type changes and changed placeholders (`{amount}`, `{name}`, `%s`) by key path. The landing page is also an interactive checkout-label demo — switch English, Tamil, German, Hindi or Arabic at 100–200% text size to see the label clip. Files are read in the tab and never uploaded, up to 1 MiB each, nested keys supported.
+
+`Free:` everything — sample check, your own UTF-8 JSON files up to 1 MiB each, all checks, text-overflow demo
+
 ---
 
 ## Productivity & writing
@@ -224,6 +230,12 @@ Paste a 1-star review, return request, late-delivery complaint or product questi
 Drop the original and the revised contract, quote or terms (PDF, DOCX or TXT) and see changed words as red and green lines. Amounts, dates, deadlines, obligation words, liability, penalty, termination, scope and other changes get a risk tag, and the file never leaves the tab. It is a text comparison tool, not legal advice.
 
 `Free:` change summary + the first 3 changed clauses in detail · `Pro $9 once:` every changed clause, print/PDF redline report, CSV checklist, HTML report
+
+### [SKU Check](https://0xriiio.github.io/sku-check/) — compare a store export with a supplier stock list by SKU
+
+Select **Try fictional data** (or drop your own CSVs) to match a store export against a supplier file. Pick the SKU and quantity column for each side — the names can differ — and get a review table of changed quantities (8 → 4 is −4), store-only and supplier-only items, duplicate SKUs, blank SKUs and invalid stock, then save the full report as CSV. No signup; files stay in the tab (UTF-8 CSV, up to 5 MB and 30,000 records per file). A paid Reorder Planner is a separate offline tool, not needed for this check.
+
+`Free:` everything — Try fictional data, column mapping, filters, full CSV report, downloadable offline HTML
 
 ---
 
