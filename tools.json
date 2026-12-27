@@ -1144,6 +1144,108 @@
         "small business",
         "redaction"
       ]
+    },
+    {
+      "slug": "carenote",
+      "name": "CareNote (돌봄노트 스튜디오)",
+      "url": "https://carenote-web-alpha.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Family caregiver binder studio for Korean families (English UI at /en): enter a parent's medications, hospital visits and emergency contacts → large-print (15pt) black-and-white A4 PDF binder of 10–15 pages — fridge 119 emergency card with 2 cut-out cards, medication master list, weekly medication check chart whose columns grow with the number of medicines, pre-visit question memo, hospital list, sibling/caregiver handover sheet and medical-expense notes. Runs in the browser; nothing uploaded.",
+      "free": "1-click sample, full preview, 2-page watermarked PDF (emergency card + 1-page weekly chart)",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/carenote-pro"
+      },
+      "tags": [
+        "korea",
+        "caregiver",
+        "medication",
+        "elderly care",
+        "pdf",
+        "print",
+        "health"
+      ]
+    },
+    {
+      "slug": "bulletin",
+      "name": "Bulletin Studio (주보공방)",
+      "url": "https://bulletin-web.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Church bulletin studio for small Korean churches: church name, worship order, hymn numbers, prayer topics and notices → A4 two-sided bi-fold bulletin (4 pages, 2 columns), children's ministry bulletins (up to 4 departments), 5 seasonal service order sheets (watch-night, new year, Christmas, Easter, Thanksgiving), KakaoTalk notice text and a 1080×1080 mobile summary PNG. No hymn lyrics or Bible text built in — only the numbers and references you type. Runs in the browser.",
+      "free": "1-click sample, full preview, basic-design 1-page cover PDF with watermark",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/bulletin-pro"
+      },
+      "tags": [
+        "korea",
+        "church",
+        "bulletin",
+        "print",
+        "pdf",
+        "template"
+      ]
+    },
+    {
+      "slug": "chartform",
+      "name": "ChartForm (차트폼)",
+      "url": "https://chartform-web-sage.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Clinic intake-form studio for Korean clinics, dental and Korean-medicine practices: pick one of 6 specialty presets (dental, Korean medicine, dermatology, internal medicine, pediatrics, orthopedics), add your clinic name and logo, edit items → A4 PDF set of first-visit questionnaire, personal-information consent form and pre-treatment notice. The logo is resized in the browser only. Runs in the browser.",
+      "free": "1-click sample, full preview, 1-page dental intake form PDF with watermark",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/chartform-pro"
+      },
+      "tags": [
+        "korea",
+        "clinic",
+        "form",
+        "intake",
+        "consent",
+        "pdf",
+        "dental"
+      ]
+    },
+    {
+      "slug": "snappacket",
+      "name": "SnapPacket (스냅패킷)",
+      "url": "https://snappacket-web.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Client packet studio for photographers and videographers (Korean and English UI): save your studio details, bank account and cancellation rules once, then enter the client, shoot date, place, fee and usage scope → booking confirmation message, 8-clause shooting contract PDF, portrait/model release PDF (adult or minor guardian, usage media/period/region checkboxes) and delivery & review request card. Runs in the browser; nothing uploaded.",
+      "free": "full booking message copy, watermarked 1-page preview PDF, 1-click sample client",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/snappacket-pro"
+      },
+      "tags": [
+        "korea",
+        "photography",
+        "contract",
+        "model release",
+        "pdf",
+        "freelance"
+      ]
+    },
+    {
+      "slug": "ordercake",
+      "name": "OrderCake (오더케이크)",
+      "url": "https://ordercake-web.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Order desk for one-person cake and dessert shops: paste a KakaoTalk/DM order message → order card (customer, contact, pickup date-time, size, flavour, lettering, options, memo), auto-checks lettering length limits per size, business hours, closed days, minimum lead time and flavour list, adds option prices with deposit and balance, copies pickup reminder and refund-policy messages, and prints an order card PDF and a weekly production sheet PDF. Runs in the browser.",
+      "free": "3 sample orders (not saved), basic rules, watermarked order card PDF",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/ordercake-pro"
+      },
+      "tags": [
+        "korea",
+        "bakery",
+        "cake",
+        "orders",
+        "small business",
+        "pdf"
+      ]
     }
   ]
 }
