@@ -1282,6 +1282,75 @@
         "ecommerce",
         "small business"
       ]
+    },
+    {
+      "slug": "bookletpress",
+      "name": "BookletPress (부클릿프레스)",
+      "url": "https://bookletpress-web.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Booklet and N-up PDF imposition studio: drop a PDF and get a saddle-stitch booklet (2-up, pages reordered for a fold-in-half duplex flip) or an N-up handout PDF (2, 4 or 6 pages per side) to print and fold, with crop guides, page numbers and a 180° back-side fix. Includes a duplex orientation test sheet. Runs 100% in the browser, no upload.",
+      "free": "duplex orientation test sheet, 1-click 8-page sample PDF, booklet preview of the first 4 pages (watermarked)",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/bookletpress-pro"
+      },
+      "tags": [
+        "korea",
+        "pdf",
+        "booklet",
+        "imposition",
+        "n-up",
+        "print",
+        "duplex",
+        "church",
+        "academy"
+      ]
+    },
+    {
+      "slug": "cleanexif",
+      "name": "CleanExif (클린이엑시프)",
+      "url": "https://cleanexif-web.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Photo privacy cleaner and submission batch converter: drop JPG, PNG or WebP photos to see the GPS location, device name, lens, body serial, capture date and settings inside them, strip all EXIF/XMP/IPTC metadata by re-encoding in the browser, verify 0 items remain per photo, then resize to a target KB and max side, rename by rule and export a ZIP with a verification report PDF. No upload.",
+      "free": "3 photos, JPG up to 1600px, individual save, 0-item verification, 1-click 3-photo sample",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/cleanexif-pro"
+      },
+      "tags": [
+        "korea",
+        "photo",
+        "exif",
+        "gps",
+        "privacy",
+        "metadata",
+        "resize",
+        "zip",
+        "pdf"
+      ]
+    },
+    {
+      "slug": "petcarekit",
+      "name": "PetCareKit (펫케어키트)",
+      "url": "https://petcarekit-web.vercel.app",
+      "category": "Also in Korean",
+      "summary": "Pet care and sitting card studio: enter feeding amounts, medication times, allergies, behaviour notes, emergency contacts, treatment consent limit, vaccinations and weight to get A4 PDFs — fridge summary card, cut-out mini cards, detailed care guide, 7-day feeding and medication checklist, vaccination record with overdue/due-soon days, weight record with chart, and a handover checklist. Runs in the browser, no upload, no Excel.",
+      "free": "1-click sample pet (Bori), input checks, a watermarked one-page summary card PDF",
+      "pro": {
+        "price": "$9 once",
+        "url": "https://hongsam0.gumroad.com/l/petcarekit-pro"
+      },
+      "tags": [
+        "korea",
+        "pet",
+        "dog",
+        "cat",
+        "pet sitter",
+        "feeding",
+        "medication",
+        "vaccination",
+        "pdf"
+      ]
     }
   ]
 }
