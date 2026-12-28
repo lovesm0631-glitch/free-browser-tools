@@ -1351,6 +1351,24 @@
         "vaccination",
         "pdf"
       ]
+    },
+    {
+      "slug": "sofia-instagram-character-counter",
+      "name": "Sofia Instagram character counter",
+      "url": "https://www.sofia-post.com/en/tools/character-counter/instagram",
+      "category": "Productivity & writing",
+      "summary": "Count an Instagram caption as you type: characters against the 2,200 limit, hashtags (30 at most) and @mentions (20 at most) — run in the browser with no account or payment.",
+      "free": "Everything — live character, hashtag and mention counts and caption tips",
+      "pro": null,
+      "tags": [
+        "instagram",
+        "character counter",
+        "caption",
+        "hashtags",
+        "mentions",
+        "social media",
+        "writing"
+      ]
     }
   ]
 }
