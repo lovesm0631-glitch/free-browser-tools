@@ -12,7 +12,7 @@ A few have a one-time Pro upgrade that removes a limit (a watermark, a page cap,
 100% client-side  ·  no account  ·  no upload  ·  no subscription
 ```
 
-**Find it by task:** trim or fade audio without uploading · screen recording to GIF under 8 MB · passport photo 4×6 print sheet · watermark Etsy listing photos · `.cube` LUT from a reference photo · time zone meeting planner · bank statement PDF to Excel · redact a PDF so the text is gone · fix broken Korean CSV encoding · SRT subtitle repair · app icon and favicon set · SVG CSS animation · invoice and quote PDF · event countdown timer · Airbnb Wi-Fi QR sign · i18n JSON validator without upload · CSV translation QA · translation placeholder checker · review and CS reply drafts for online sellers · unused CSS in a real browser · contract V1 vs V2 redline · family memoir PDF · Korean half-day annual leave calculator · design tokens from a live page · Korean lease-expiry notice deadline calculator · AI search (GEO) crawler audit · Korean refund calculator · Korean phone-plan savings calculator · 2027 GoodNotes planner with real PDF hyperlinks · Korean winter-break worksheet maker (Hangul, math, mazes) · clinic hours and aftercare posters (dental, skin, Korean medicine) · hospital receipt masking and insurance-claim PDF bundle · clinic daily close reconciliation (EMR vs card terminal) · A4 label sheets for pharmacies and clinics (price tags, dosage stickers, QR) · compare two translation JSON files in the browser · compare a store export with a supplier stock list by SKU · Instagram caption character, hashtag and mention counter · saddle-stitch booklet and N-up PDF imposition · strip GPS and camera metadata from photos · pet-sitting card with feeding, medication and emergency contacts
+**Find it by task:** trim or fade audio without uploading · screen recording to GIF under 8 MB · passport photo 4×6 print sheet · watermark Etsy listing photos · `.cube` LUT from a reference photo · time zone meeting planner · bank statement PDF to Excel · redact a PDF so the text is gone · fix broken Korean CSV encoding · SRT subtitle repair · app icon and favicon set · SVG CSS animation · invoice and quote PDF · event countdown timer · Airbnb Wi-Fi QR sign · i18n JSON validator without upload · CSV translation QA · translation placeholder checker · review and CS reply drafts for online sellers · unused CSS in a real browser · contract V1 vs V2 redline · family memoir PDF · Korean half-day annual leave calculator · design tokens from a live page · Korean lease-expiry notice deadline calculator · AI search (GEO) crawler audit · Korean refund calculator · Korean phone-plan savings calculator · 2027 GoodNotes planner with real PDF hyperlinks · Korean winter-break worksheet maker (Hangul, math, mazes) · clinic hours and aftercare posters (dental, skin, Korean medicine) · hospital receipt masking and insurance-claim PDF bundle · clinic daily close reconciliation (EMR vs card terminal) · A4 label sheets for pharmacies and clinics (price tags, dosage stickers, QR) · compare two translation JSON files in the browser · compare a store export with a supplier stock list by SKU · Instagram caption character, hashtag and mention counter · saddle-stitch booklet and N-up PDF imposition · strip GPS and camera metadata from photos · pet-sitting card with feeding, medication and emergency contacts · stamp and seam-seal a contract PDF · one photo to a 3D parallax card · cancel video dialogue and dub your own voice · Korean 2027 wage-split payment checker · A4 invoice PDF to 4×6 thermal labels · cut out a product photo onto a studio backdrop · SEO file names, alt text and WebP in bulk · 1-person corporation shareholders' meeting minutes
 
 - [Design & creators](#design--creators)
 - [Developer tools](#developer-tools)
@@ -93,6 +93,36 @@ Watermarks product photos and page screenshots for digital-product sellers (Etsy
 
 `Free:` 3 files, 2000 px, PNG with a small credit · `Pro $9 once:` 20 files, full resolution, 300 DPI, logo, PDF (one page per file), ZIP, no credit
 
+### [DepthCard 3D](https://depthcard-app.vercel.app) — one photo → a 3D parallax card (GIF, WebM or still)
+
+Drop a photo and DepthCard estimates a depth map from edges and brightness in the browser, then renders it as a card that tilts with the pointer. Four presets (product, portrait, landscape, 9:16 shorts), a depth brush to push a spot nearer or farther, and a before/after compare slider.
+
+`Free:` 1 photo per run, GIF up to 480 px and 3 s (10 fps), PNG still, depth brush, depth-map view · `Pro $9 once:` 10 photos per run up to 720 px, GIF up to 6 s at 12 fps, WebM turntable video at 24 fps, 9:16 shorts preset
+
+### [DubStudio](https://dubstudio-app.vercel.app) — cancel video dialogue and dub it with your own voice
+
+DubStudio subtracts the centre channel (where dialogue sits in most films and cartoons) while keeping the stereo music bed, lets you record your voice from the microphone, mixes it in from 0:00 and exports a WAV — or a dubbed WebM video on Pro. Four presets: anime dub, movie parody, narration, dub over original.
+
+`Free:` 1 video per run up to 30 s, dialogue removal, 4 presets, microphone recording and mix, WAV export · `Pro $9 once:` 10 videos per run up to 600 s, dubbed WebM video export, 200 MB files
+
+### [KeyFit](https://keyfit-app.vercel.app) — change key, cut to 2:30, join a 2-song medley in the browser
+
+A backing-track editor for ceremonies and auditions: lower or raise the key without changing the tempo, cut a song to 2:30 / 1:30 / 30 s on bar lines, join verse 1 and the last chorus or two songs into a medley, add synthesized intro layers and hall reverb, and export MP3 or WAV. Re-download the same settings any time.
+
+`Free:` full-song MP3 128 kbps one version, key change ±4 semitones with tempo kept, 2:30/1:30/30 s cuts, verse 1 + last chorus join, −14 LUFS match · `Pro $9 once:` 2-song medley and six synthesized layers, convolution reverb (5 rooms) and EQ, 24-bit 48 kHz WAV + MP3 320 kbps, ±12 semitones, up to 4 key versions, ceremony cue-sheet PDF
+
+### [SceneDrop](https://scenedrop-app.vercel.app) — cut out a product photo and set it on a studio backdrop
+
+Reads the backdrop colour from the border of the photo, flood-fills similar pixels inwards with a feathered edge, and sets the product on one of 12 studio, cafe or nature backdrops. Marketplace presets (SmartStore 1000×1000, Coupang 780×780, Instagram 1080×1350, profile 400×400) and a before/after sample — all in the tab, no upload.
+
+`Free:` 1 photo, output capped at 1080 px, 6 backdrops, JPG download · `Pro $9 once:` original-resolution export, all 12 backdrops, transparent PNG, up to 20 photos per run in one ZIP
+
+### [AltBatch](https://altbatch-app.vercel.app) — SEO image file names, alt text and WebP in bulk
+
+Drop product or blog images and get keyword-led, hyphenated file names (Korean romanised: 여름 가방 → yeoreum-gabang-01.webp), editable alt text per row with CSV/TXT export, and WebP versions in one pass. Three templates and four situation presets; images are read and re-encoded inside the tab.
+
+`Free:` 3 images, original format, keyword-led names, alt text editing, CSV download · `Pro $9 once:` up to 50 images, WebP conversion with quality control, transparent WebP per image, one renamed ZIP with alt-text.csv, alt-text.txt and every image
+
 ---
 
 ## Developer tools
@@ -160,6 +190,12 @@ Build a link page and download a single HTML file with a QR business card and a 
 Line up your clients' and teammates' clocks side by side, see the hours that overlap 09:00–18:00 for every city, and copy a meeting proposal with each local time and day already in it. Calculated in the browser from `Intl.DateTimeFormat`.
 
 `Free:` 3 cities, hour overlap, proposal copy · `Pro $7 once:` unlimited cities, team presets, golden-hour search, Slack and e-mail formats, .ics invite, offline copy
+
+### [FloorSnap](https://floorsnap-app.vercel.app) — will the furniture fit? Drag it onto your floor plan
+
+Upload a listing screenshot, a scan or a photo of a hand-drawn floor plan, drag one line over a wall with a known length to set the scale, then drag real-size furniture blocks — single/double/queen/king bed, sofa, desk, dining table, wardrobe, fridge, door swing, custom sizes. Overlaps and blocked door swings are flagged geometrically; drag to move, rotate with a handle or R, nudge with arrow keys, 5 cm snap, undo/redo.
+
+`Free:` upload a plan, set the scale, 3 furniture blocks, full overlap and door-swing check, sample floor plan · `Pro $7 once:` unlimited furniture blocks, save/load a scene as .json, 2× PNG export of a clean plan, one-page A4 landscape PDF
 
 ---
 
@@ -231,6 +267,18 @@ Drop the original and the revised contract, quote or terms (PDF, DOCX or TXT) an
 
 `Free:` change summary + the first 3 changed clauses in detail · `Pro $9 once:` every changed clause, print/PDF redline report, CSV checklist, HTML report
 
+### [SealPress](https://sealpress-app.vercel.app) — stamp, sign and seam-seal contract PDFs in the browser
+
+Drop a PDF, pick a preset — a Korean corporate seam stamp (간인) that crosses the fold across pages with caption and date, a corner quote seal, a personal seal with handwritten signature — drag the stamp on the page preview and save real PDF output. Any PNG seal works (white becomes transparent); Pro strips PDF metadata.
+
+`Free:` 1 PDF per run, 1 stamp per run, corporate seam-stamp preset with real PDF output (25 MB max) · `Pro $9 once:` 10 PDFs per run up to 50 MB, every preset (seam stamp, quote seal, personal seal, signature, every-page stamp), metadata stripping and full-page seams
+
+### [LabelTrim](https://labeltrim-kr.vercel.app) — A4 invoice PDF → true 4×6 thermal labels
+
+Marketplaces and carriers hand you an A4 or Letter invoice PDF full of shipping labels; LabelTrim finds every printed label block, crops it to a true 288×432 pt (4×6 in) page as a vector PDF page object — text and barcodes stay sharp at printer resolution — with portrait 4×6 or landscape 6×4 presets.
+
+`Free:` 1 PDF, the first label exported as a 4×6 PDF, label detection and preview · `Pro $9 once:` every label from every page in one combined PDF, a ZIP with one file per label, up to 10 PDFs per run, trim marks and inner margin control
+
 ### [SKU Check](https://0xriiio.github.io/sku-check/) — compare a store export with a supplier stock list by SKU
 
 Select **Try fictional data** (or drop your own CSVs) to match a store export against a supplier file. Pick the SKU and quantity column for each side — the names can differ — and get a review table of changed quantities (8 → 4 is −4), store-only and supplier-only items, duplicate SKUs, blank SKUs and invalid stock, then save the full report as CSV. No signup; files stay in the tab (UTF-8 CSV, up to 5 MB and 30,000 records per file). A paid Reorder Planner is a separate offline tool, not needed for this check.
@@ -287,6 +335,9 @@ The same studio builds Korean-first tools. Each one runs the same way — in the
 | [BookletPress (부클릿프레스)](https://bookletpress-web.vercel.app) | Saddle-stitch booklet and N-up (2/4/6-up) PDF imposition studio: drop a PDF → correctly ordered booklet for a fold-in-half duplex flip, crop guides, page numbers, 180° back-side fix, duplex orientation test sheet | booklet preview of the first 4 pages (watermarked), duplex test sheet | $9 once |
 | [CleanExif (클린이엑시프)](https://cleanexif-web.vercel.app) | Photo privacy cleaner: strip GPS, device, serial and camera EXIF from JPG/PNG/WebP in the browser, verify 0 items remain, then resize to a target KB, rename by rule and export a ZIP with a verification report PDF | 3 photos, JPG up to 1600px, individual save | $9 once |
 | [PetCareKit (펫케어키트)](https://petcarekit-web.vercel.app) | Pet-sitting card studio: feeding, medication, allergies, emergency contacts, treatment consent, vaccination and weight records → A4 summary card, cut-out mini cards, 7-day checklist, weight chart and handover sheet PDFs | 1-click sample, a watermarked one-page summary card | $9 once |
+| [RecordLens (생기부 렌즈)](https://recordlens-app.vercel.app) | Korean school record (NEIS 학교생활기록부Ⅱ PDF) organizer: 세특·창의적 체험활동·행동특성·awards and reading → grade-by-grade index, keyword overlap/gap check, 30 record material cards, 30 predicted interview questions citing the record sentences, PDF report | first-grade summary and lists, top 5 keywords, watermarked 1-page A4 summary PDF, full virtual-student sample | $9 once |
+| [WageSplit 2027 (임금분리)](https://wagesplit-kr.vercel.app) | Korean wage-cost split-payment checker for the rule taking effect 2027-01-01 (근로기준법 제44조의4): eligibility wizard from contract type, amount, duration and signing date, 5-day transfer deadline D-day with 2027 Korean holidays rolled over, monthly ledger, 5 official forms and A4 summary PDF | full wizard, 3 sample contracts (public, private, shipbuilding), 5-day D-day, 1 saved site, watermarked form previews and summary PDF | $9 once |
+| [OneCorp Minutes (주총서류봇)](https://onecorp-minutes.vercel.app) | Written resolution (서면결의서) and shareholders' meeting minutes (주주총회 의사록) for a one-person corporation from company details, with warnings for 1-person pitfalls (no false "held" wording, unanimous written consent, 3/31 deadline, director pay cap, distributable profit) — print or save as PDF | all features free (watermarked); 6-form DOCX/HWPX kit and 8 pitfalls are a separate Kmong kit | free |
 
 ---
 
